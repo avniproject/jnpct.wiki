@@ -52,41 +52,41 @@ All the reports for JNPCT are Aggregated reports. Numbers are shown in the repor
 
 **Title of report in Jasper -**  [Child growth monitoring](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_growth_monitoring&standAlone=true)
 
-## 3. Child growth monitoring (7 months TO 5 years child)
+## 3. Child growth monitoring (7 months to 5 years child)
 
 **Criteria/logic for data -** 
 
-**Title of report in Jasper -** 
+**Title of report in Jasper -** [Child growth monitoring (7 months to 5 years child)](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_growth_monitoring_7_month_to_5_year_&standAlone=true)
 
 ## 4. Child - Morbidity status within 0-59 days
 
 **Criteria/logic for data -** 
 
-**Title of report in Jasper -** 
+**Title of report in Jasper -** [Child - Morbidity status within 0-59 days](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild___Morbidity_Status_Within_0_59_Days&standAlone=true)
 
 ## 5. Child PNC - Not visited within 60 days of birth
 
 **Criteria/logic for data -** 
 
-**Title of report in Jasper -** 
+**Title of report in Jasper -** [Child PNC - Not visited within 60 days of birth](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_PNC___Not_Visited_Within_60_Days_of_Birth&standAlone=true)
 
 ## 6. Current ANC - Actionable
 
 **Criteria/logic for data -** 
 
-**Title of report in Jasper -** 
+**Title of report in Jasper -** [Current ANC - Actionable](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FCurrent_ANC___Actionable&standAlone=true)
 
 ## 7. Delivered women - Achievement
 
 **Criteria/logic for data -** 
 
-**Title of report in Jasper -** 
+**Title of report in Jasper -** [Delivered women - Achievement](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FDelivered_Women___Achievement&standAlone=true)
 
 ## 8. Delivery Care
 
 **Criteria/logic for data -** 
 
-**Title of report in Jasper -** 
+**Title of report in Jasper -** [Delivery Care](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FDelivery_care&standAlone=true)
 
 ## 9. Delivery care of high-risk pregnancy 
 
