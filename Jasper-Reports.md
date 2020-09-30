@@ -35,19 +35,26 @@
 [17. Task generated and task completed](https://github.com/avniproject/jnpct/wiki/Jasper-Reports#17-task-generated-and-task-completed)
 
 ## Report Description - 
+
+#### Common features - 
+
+All the reports for JNPCT are Aggregated reports. Numbers are shown in the reports and numbers are linked to respective line lists. 
+
 ## 1. Child and Maternal Death
 
 **Criteria/logic for data -** 
 
 **Title of report in Jasper -** 
 
-Child and Maternal Death[Child and Maternal Death](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_and_Maternal_Death&standAlone=true)
+[Child and Maternal Death](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_and_Maternal_Death&standAlone=true)
 
 ## 2. Child growth monitoring (0 to 6 months child)
 
 **Criteria/logic for data -** 
 
 **Title of report in Jasper -** 
+
+[Child growth monitoring](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_growth_monitoring&standAlone=true)
 
 ## 3. Child growth monitoring (7 months TO 5 years child)
 
