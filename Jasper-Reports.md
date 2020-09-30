@@ -36,19 +36,105 @@
 
 ## Report Description - 
 ## 1. Child and Maternal Death
+
+**Criteria/logic for data -** 
+
+**Title of report in Jasper -** 
+
+Child and Maternal Death[Child and Maternal Death](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_and_Maternal_Death&standAlone=true)
+
 ## 2. Child growth monitoring (0 to 6 months child)
+
+**Criteria/logic for data -** 
+
+**Title of report in Jasper -** 
+
 ## 3. Child growth monitoring (7 months TO 5 years child)
+
+**Criteria/logic for data -** 
+
+**Title of report in Jasper -** 
+
 ## 4. Child - Morbidity status within 0-59 days
+
+**Criteria/logic for data -** 
+
+**Title of report in Jasper -** 
+
 ## 5. Child PNC - Not visited within 60 days of birth
+
+**Criteria/logic for data -** 
+
+**Title of report in Jasper -** 
+
 ## 6. Current ANC - Actionable
+
+**Criteria/logic for data -** 
+
+**Title of report in Jasper -** 
+
 ## 7. Delivered women - Achievement
+
+**Criteria/logic for data -** 
+
+**Title of report in Jasper -** 
+
 ## 8. Delivery Care
+
+**Criteria/logic for data -** 
+
+**Title of report in Jasper -** 
+
 ## 9. Delivery care of high-risk pregnancy 
+
+**Criteria/logic for data -** 
+
+**Title of report in Jasper -** 
+
 ## 10. Expectant Mothers with no. of Risk
+
+**Criteria/logic for data -** 
+
+**Title of report in Jasper -** 
+
 ## 11. Growth monitoring (nutrition status)
+
+**Criteria/logic for data -** 
+
+**Title of report in Jasper -** 
+
 ## 12. High-risk Delivery Care
+
+**Criteria/logic for data -** 
+
+**Title of report in Jasper -** 
+
 ## 13. KMC CARE
+
+**Criteria/logic for data -** 
+
+**Title of report in Jasper -** 
+
 ## 14. Newborn CARE (At Birth)
+
+**Criteria/logic for data -** 
+
+**Title of report in Jasper -** 
+
 ## 15. Registration of pregnant women
+
+**Criteria/logic for data -** 
+
+**Title of report in Jasper -** 
+
 ## 16. Status of anaemia among registered ANC and PNC
+
+**Criteria/logic for data -** 
+
+**Title of report in Jasper -** 
+
 ## 17. Task generated and task completed
+
+**Criteria/logic for data -** 
+
+**Title of report in Jasper -** 
