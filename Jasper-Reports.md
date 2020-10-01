@@ -18,7 +18,7 @@
 
 [9. Delivery care of high-risk pregnancy ](https://github.com/avniproject/jnpct/wiki/Jasper-Reports#9-delivery-care-of-high-risk-pregnancy)
 
-[10. Expectant Mothers with no. of Risk](https://github.com/avniproject/jnpct/wiki/Jasper-Reports#10-expectant-mothers-with-no-of-risk)
+[10. Expectant Mothers with number of Risk](https://github.com/avniproject/jnpct/wiki/Jasper-Reports#10-expectant-mothers-with-no-of-risk)
 
 [11. Growth monitoring (nutrition status)](https://github.com/avniproject/jnpct/wiki/Jasper-Reports#11-growth-monitoring-nutrition-status)
 
@@ -48,6 +48,14 @@ All the reports for JNPCT are Aggregated reports. Numbers are shown in the repor
 
 **Filters -** 
 
+Start date and End date - 
+
+PHC - 
+
+Subcenter - 
+
+Village - 
+
 ## 2. Child growth monitoring (0 to 6 months child)
 
 **Criteria/logic for data -** 
@@ -55,6 +63,16 @@ All the reports for JNPCT are Aggregated reports. Numbers are shown in the repor
 **Title of report in Jasper -**  [Child growth monitoring](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_growth_monitoring&standAlone=true)
 
 **Filters -** 
+
+Start date and End date - 
+
+PHC - 
+
+Subcenter - 
+
+Village - 
+
+Exited -
 
 ## 3. Child growth monitoring (7 months to 5 years child)
 
@@ -64,6 +82,16 @@ All the reports for JNPCT are Aggregated reports. Numbers are shown in the repor
 
 **Filters -** 
 
+Start date and End date - 
+
+PHC - 
+
+Subcenter - 
+
+Village - 
+
+Exited -
+
 ## 4. Child - Morbidity status within 0-59 days
 
 **Criteria/logic for data -** 
@@ -71,6 +99,14 @@ All the reports for JNPCT are Aggregated reports. Numbers are shown in the repor
 **Title of report in Jasper -** [Child - Morbidity status within 0-59 days](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild___Morbidity_Status_Within_0_59_Days&standAlone=true)
 
 **Filters -** 
+
+Start date and End date (Mandatory)- 
+
+PHC - 
+
+Subcenter - 
+
+Village - 
 
 ## 5. Child PNC - Not visited within 60 days of birth
 
@@ -80,6 +116,14 @@ All the reports for JNPCT are Aggregated reports. Numbers are shown in the repor
 
 **Filters -** 
 
+Start date and End date - 
+
+PHC - 
+
+Subcenter - 
+
+Village - 
+
 ## 6. Current ANC - Actionable
 
 **Criteria/logic for data -** 
@@ -87,6 +131,16 @@ All the reports for JNPCT are Aggregated reports. Numbers are shown in the repor
 **Title of report in Jasper -** [Current ANC - Actionable](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FCurrent_ANC___Actionable&standAlone=true)
 
 **Filters -** 
+
+Start date and End date - 
+
+PHC - 
+
+Subcenter - 
+
+Village - 
+
+Exited -
 
 ## 7. Delivered women - Achievement
 
@@ -96,6 +150,16 @@ All the reports for JNPCT are Aggregated reports. Numbers are shown in the repor
 
 **Filters -** 
 
+Start date and End date - 
+
+PHC - 
+
+Subcenter - 
+
+Village - 
+
+Exited -
+
 ## 8. Delivery Care
 
 **Criteria/logic for data -** 
@@ -103,6 +167,14 @@ All the reports for JNPCT are Aggregated reports. Numbers are shown in the repor
 **Title of report in Jasper -** [Delivery Care](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FDelivery_care&standAlone=true)
 
 **Filters -** 
+
+Start date and End date - 
+
+PHC - 
+
+Subcenter - 
+
+Village - 
 
 ## 9. Delivery care of high-risk pregnancy 
 
@@ -112,13 +184,35 @@ All the reports for JNPCT are Aggregated reports. Numbers are shown in the repor
 
 **Filters -** 
 
-## 10. Expectant Mothers with no. of Risk
+Start date and End date - 
+
+PHC - 
+
+Subcenter - 
+
+Village - 
+
+Exited - 
+
+## 10. Expectant Mothers with number of Risks
 
 **Criteria/logic for data -** 
 
 **Title of report in Jasper -** [Expectant mother with no of risk](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FExpectant_Mothers_with_no_of_risk&standAlone=true)
 
 **Filters -** 
+
+Start date and End date - 
+
+PHC - 
+
+Subcenter - 
+
+Village - 
+
+Exited - 
+
+ANC/Delivered - 
 
 ## 11. Growth monitoring (nutrition status)
 
@@ -128,6 +222,16 @@ All the reports for JNPCT are Aggregated reports. Numbers are shown in the repor
 
 **Filters -** 
 
+Start date and End date - 
+
+PHC - 
+
+Subcenter - 
+
+Village - 
+
+Exited - 
+
 ## 12. High-risk Delivery Care
 
 **Criteria/logic for data -** 
@@ -135,6 +239,18 @@ All the reports for JNPCT are Aggregated reports. Numbers are shown in the repor
 **Title of report in Jasper -** [High-risk Delivery Care](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FHigh_Risk_Delivery_Care&standAlone=true)
 
 **Filters -** 
+
+Start date and End date - 
+
+PHC - 
+
+Subcenter - 
+
+Village - 
+
+ANC/Delivered - 
+
+Exited - 
 
 ## 13. KMC Care
 
@@ -144,6 +260,16 @@ All the reports for JNPCT are Aggregated reports. Numbers are shown in the repor
 
 **Filters -** 
 
+Start date and End date (Mandatory) - 
+
+PHC - 
+
+Subcenter - 
+
+Village - 
+
+Exited - 
+
 ## 14. Newborn Care (At Birth)
 
 **Criteria/logic for data -** 
@@ -151,6 +277,16 @@ All the reports for JNPCT are Aggregated reports. Numbers are shown in the repor
 **Title of report in Jasper -** [Newborn Care ](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FNewborn_care&standAlone=true)
 
 **Filters -** 
+
+Start date and End date - 
+
+PHC - 
+
+Subcenter - 
+
+Village - 
+
+Exited - 
 
 ## 15. Registration of pregnant women
 
@@ -160,6 +296,16 @@ All the reports for JNPCT are Aggregated reports. Numbers are shown in the repor
 
 **Filters -** 
 
+Start date and End date - 
+
+PHC - 
+
+Subcenter - 
+
+Village - 
+
+Exited - 
+
 ## 16. Status of anaemia among registered ANC and PNC
 
 **Criteria/logic for data -** 
@@ -168,6 +314,16 @@ All the reports for JNPCT are Aggregated reports. Numbers are shown in the repor
 
 **Filters -** 
 
+Start date and End date - 
+
+PHC - 
+
+Subcenter - 
+
+Village - 
+
+Exited - 
+
 ## 17. Task generated and task completed
 
 **Criteria/logic for data -** 
@@ -175,3 +331,13 @@ All the reports for JNPCT are Aggregated reports. Numbers are shown in the repor
 **Title of report in Jasper -** [Task generated and task completed](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FTask_generated_and_task_completed&standAlone=true)
 
 **Filters -** 
+
+Start date and End date - 
+
+PHC - 
+
+Subcenter - 
+
+Village - 
+
+Exited - 
