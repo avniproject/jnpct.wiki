@@ -4,7 +4,7 @@
 
 [2. Child growth monitoring (0 to 6 months child)](https://github.com/avniproject/jnpct/wiki/Jasper-Reports#2-child-growth-monitoring-0-to-6-months-child)
 
-[3. Child growth monitoring (7 months TO 5 years child)](https://github.com/avniproject/jnpct/wiki/Jasper-Reports#3-child-growth-monitoring-7-months-to-5-years-child)
+[3. Child growth monitoring (7 months to 5 years child)](https://github.com/avniproject/jnpct/wiki/Jasper-Reports#3-child-growth-monitoring-7-months-to-5-years-child)
 
 [4. Child - Morbidity status within 0-59 days](https://github.com/avniproject/jnpct/wiki/Jasper-Reports#4-child---morbidity-status-within-0-59-days)
 
