@@ -2,7 +2,7 @@
 
 [1. Child and Maternal Death](https://github.com/avniproject/jnpct/wiki/Jasper-Reports#1-child-and-maternal-death)
 
-[2. Child growth monitoring (0 to 6 months child)](https://github.com/avniproject/jnpct/wiki/Jasper-Reports#2-child-growth-monitoring-0-to-6-months-child)
+[2. Child growth monitoring](https://github.com/avniproject/jnpct/wiki/Jasper-Reports#2-child-growth-monitoring-0-to-6-months-child)
 
 [3. Child growth monitoring (7 months to 5 years child)](https://github.com/avniproject/jnpct/wiki/Jasper-Reports#3-child-growth-monitoring-7-months-to-5-years-child)
 
@@ -47,11 +47,11 @@ https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdXjHHmIoAiLCe_ok8/edit#gi
 
 |PHC|Neonatal death(0-28 days)|Infant death (0 day - 1 year)| Child death under 5( From 1 yr to 5 yrs)|Maternal death|
 |---|-------------------------|-----------------------------|-----------------------------------------|--------------|
-|Sildha|Number of neonatal deaths reported|number of infant death reported|number of child (under 5) reported|number of maternal death reported|
+|Sildha|Number of neonatal deaths reported in this PHC|number of infant death reported in this PHC|number of child (under 5) reported in this PHC|number of maternal death reported in this PHC|
 |Rohiyal|||||
 |Mohna|||||
 |Tutarkhed|||||
-|Total|||||
+|Total|Total number of neonatal deaths|Total number of Infant deaths|Total number of child deaths (under 5 yrs)|Toatl number of maternal deaths|
 
 **Title of report in Jasper -**  [Child and Maternal Death](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_and_Maternal_Death&standAlone=true)
 
@@ -65,25 +65,29 @@ Subcenter - Name of SCs to apply filter
 
 Village - Name of villages to apply filter
 
-## 2. Child growth monitoring (0 to 6 months child)
+## 2. Child growth monitoring 
 
 **Criteria/logic for data -** 
 
 https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdXjHHmIoAiLCe_ok8/edit#gid=1647040064
 
+|PHC|Children at 0-6 months |      |                    |                      | children at 7th month|||
+|.  |Current.               |Normal|Severely underweight|Moderately underweight|Current| Normal|SAM|MAM|
+|---|||
+
 **Title of report in Jasper -**  [Child growth monitoring](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_growth_monitoring&standAlone=true)
 
 **Filters -** 
 
-Start date and End date - 
+Start date and End date - On DOB of child
 
-PHC - 
+PHC - Name of PHCs
 
-Subcenter - 
+Subcenter - Name of Subcenters
 
-Village - 
+Village - Name of villages
 
-Exited -
+Exited - filter for exited/non-exited children
 
 ## 3. Child growth monitoring (7 months to 5 years child)
 
