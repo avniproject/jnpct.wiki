@@ -44,21 +44,25 @@ All the reports for JNPCT are Aggregated reports. Numbers are shown in the repor
 
 **Criteria/logic for data -** 
 
+https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdXjHHmIoAiLCe_ok8/edit#gid=1955342939
+
 **Title of report in Jasper -**  [Child and Maternal Death](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_and_Maternal_Death&standAlone=true)
 
 **Filters -** 
 
-Start date and End date - 
+Start date and End date - On enrolment
 
-PHC - 
+PHC - Name of PHCs to apply filter 
 
-Subcenter - 
+Subcenter - Name of SCs to apply filter
 
-Village - 
+Village - Name of villages to apply filter
 
 ## 2. Child growth monitoring (0 to 6 months child)
 
 **Criteria/logic for data -** 
+
+https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdXjHHmIoAiLCe_ok8/edit#gid=1647040064
 
 **Title of report in Jasper -**  [Child growth monitoring](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_growth_monitoring&standAlone=true)
 
