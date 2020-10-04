@@ -47,6 +47,7 @@ https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdXjHHmIoAiLCe_ok8/edit#gi
 
 |PHC|Neonatal death(0-28 days)|Infant death (0 day - 1 year)| Child death under 5( From 1 yr to 5 yrs)|Maternal death|
 |Sildha|Number of neonatal deaths reported|number of infant death reported|number of child (under 5) reported|number of maternal death reported|
+|----|------|-------|--------|-----------|
 |Rohiyal|||||
 |Mohna|||||
 |Tutarkhed|||||
