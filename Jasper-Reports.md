@@ -75,20 +75,20 @@ https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdXjHHmIoAiLCe_ok8/edit#gi
 
 |PHC|Current |Normal|Severely underweight|Moderately underweight|
 |---|--------|------|--------------------|----------------------|
-|Sildha|||||
+|Sildha|Number of enrolled children of the age between 0-6 months in this PHC|Out of current total severely underweight children in this PHC|Out of current total moderately underweight children in this PHC|Out of current total Normal children in this PHC|
 |Rohiyal|||||
 |Mohna|||||
 |Tutarkhed|||||
-|Total|||||
+|Total|Total number of enrolled children of the age between 0-6 months|Out of current total severely underweight children|Out of current total moderately underweight children|Out of current total Normal children|
 
 **Children at 7th month**
 |PHC|Current| Normal|SAM|MAM|
 |---|-------|-------|---|---|
-|Sildha|||||
+|Sildha|children in first 15 days of 7th month (Age of child) in this PHC|Out of current total children with SAM status in this PHC|Out of current total children with MAM status in this PHC|Out of current total children with Normal status in this PHC|
 |Rohiyal|||||
 |Mohna|||||
 |Tutarkhed|||||
-|Total|||||
+|Total|Total children in first 15 days of 7th month (Age of child)|Out of current total children with SAM status|Out of current total children with MAM status|Out of current total children with Normal status|
 
 **Title of report in Jasper -**  [Child growth monitoring](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_growth_monitoring&standAlone=true)
 
