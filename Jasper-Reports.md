@@ -72,8 +72,9 @@ Village - Name of villages to apply filter
 https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdXjHHmIoAiLCe_ok8/edit#gid=1647040064
 
 |PHC|Children at 0-6 months |      |                    |                      | children at 7th month|||
-|.  |Current.               |Normal|Severely underweight|Moderately underweight|Current| Normal|SAM|MAM|
 |---|-----------------------|------|--------------------|----------------------|-------|-------|---|---|
+|   |Current                |Normal|Severely underweight|Moderately underweight|Current| Normal|SAM|MAM|
+
 
 **Title of report in Jasper -**  [Child growth monitoring](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_growth_monitoring&standAlone=true)
 
