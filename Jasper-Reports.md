@@ -108,19 +108,29 @@ Exited - filter for exited/non-exited children
 
 **Criteria/logic for data -** 
 
+https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdXjHHmIoAiLCe_ok8/edit#gid=1245382863
+
+|PHC|Total children 7month - 5 yrs|Normal (Latest Grade)|SAM (Latest Grade)|MAM (Latest Grade)|Removed from SAM| Added to SAM|SRH (CMTC Refferal)|CHC KAPRADA (CMTC Refferal)|CHC PINDVAL(CMTC Refferal)|DHARAMPUR(CMTC Refferal)|State HOSPITAL(CMTC Refferal)|Total(CMTC Refferal)|
+|---|-----|------|-----|----------|---------|----------|---------|--------|--------|--------|---------|-----|
+|Sildha|||||||||||||
+|Rohiyal|||||||||||||
+|Mohna|||||||||||||
+|Tutarkhed|||||||||||||
+|Total|||||||||||||	
+
 **Title of report in Jasper -** [Child growth monitoring (7 months to 5 years child)](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_growth_monitoring_7_month_to_5_year_&standAlone=true)
 
 **Filters -** 
 
-Start date and End date - 
+Start date and End date - On Age of child
 
-PHC - 
+PHC - Name of PHCs
 
-Subcenter - 
+Subcenter - Name of Subcenters
 
-Village - 
+Village - Name of villages
 
-Exited -
+Exited - filter for exited/non-exited children
 
 ## 4. Child - Morbidity status within 0-59 days
 
