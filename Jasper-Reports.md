@@ -110,13 +110,13 @@ Exited - filter for exited/non-exited children
 
 https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdXjHHmIoAiLCe_ok8/edit#gid=1245382863
 
-|PHC|Total children 7month - 5 yrs|Normal (Latest Grade)|SAM (Latest Grade)|MAM (Latest Grade)|Removed from SAM| Added to SAM|SRH (CMTC Refferal)|CHC KAPRADA (CMTC Refferal)|CHC PINDVAL(CMTC Refferal)|DHARAMPUR(CMTC Refferal)|State HOSPITAL(CMTC Refferal)|Total(CMTC Refferal)|
-|---|-----|------|-----|----------|---------|----------|---------|--------|--------|--------|---------|-----|
-|Sildha|Number of currently enrolled children age between 7 months to 5yrs in this PHC |Number of SAM out of current in this PHC|Number of MAM out of current in this PHC|Number of Normal out of current in this PHC|Number of children removed from SAM in latest visit in this PHC|Number of children added to SAM in latest visit in this PHC|Number of children referred to SRH in this PHC|Number of children referred to CHC Kaprada in this PHC|Number of children referred to CHC Pindval in this PHC|Number of children referred to CHC Pindval in this PHC|Number of children referred to Dharampur state in this PHC|Total children referred from this PHC area|
-|Rohiyal|||||||||||||
-|Mohna|||||||||||||
-|Tutarkhed|||||||||||||
-|Total|||||||||||||	
+|PHC|Total children 7month - 5 yrs|Normal (Latest Grade)|SAM (Latest Grade)|MAM (Latest Grade)|Removed from SAM| Added to SAM|State hospital(CMTC referral)|SRH(CMTC Referral)|CHC PINDVAL(CMTC Referral)|CHC Kaprada(CMTC Referral)|PHC Hospital(CMTC Referral)|Private Hospital(CMTC Referral)|CHC NANAPONDHA(CMTC Referral)|Total(CMTC Referral)|
+|---|-----|------|-----|----------|---------|----------|---------|--------|--------|--------|---------|-----|--------|--------|
+|Sildha|Number of currently enrolled children age between 7 months to 5yrs in this PHC |Number of SAM out of current in this PHC|Number of MAM out of current in this PHC|Number of Normal out of current in this PHC|Number of children removed from SAM in latest visit in this PHC|Number of children added to SAM in latest visit in this PHC|Number of children referred to state hospital|Number of children referred to SRH|Number of children referred to CHC Pindval|Number of children referred to CHC Kaprada|Number of children referred to PHC hospital|Number of children referred to Private hospital|Number of children referred to CHC Nanapondha|Total children referred|
+|Rohiyal|||||||||||||||
+|Mohna|||||||||||||||
+|Tutarkhed|||||||||||||||
+|Total|||||||||||||||
 
 **Title of report in Jasper -** [Child growth monitoring (7 months to 5 years child)](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_growth_monitoring_7_month_to_5_year_&standAlone=true)
 
