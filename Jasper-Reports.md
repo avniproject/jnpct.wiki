@@ -112,7 +112,7 @@ https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdXjHHmIoAiLCe_ok8/edit#gi
 
 |PHC|Total children 7month - 5 yrs|Normal (Latest Grade)|SAM (Latest Grade)|MAM (Latest Grade)|Removed from SAM| Added to SAM|SRH (CMTC Refferal)|CHC KAPRADA (CMTC Refferal)|CHC PINDVAL(CMTC Refferal)|DHARAMPUR(CMTC Refferal)|State HOSPITAL(CMTC Refferal)|Total(CMTC Refferal)|
 |---|-----|------|-----|----------|---------|----------|---------|--------|--------|--------|---------|-----|
-|Sildha|||||||||||||
+|Sildha|Number of currently enrolled children age between 7 months to 5yrs in this PHC |Number of SAM out of current in this PHC|Number of MAM out of current in this PHC|Number of Normal out of current in this PHC|Number of children removed from SAM in latest visit in this PHC|Number of children added to SAM in latest visit in this PHC|Number of children referred to SRH in this PHC|Number of children referred to CHC Kaprada in this PHC|Number of children referred to CHC Pindval in this PHC|Number of children referred to Dharampur state in this PHC|Total children referred from this PHC area|
 |Rohiyal|||||||||||||
 |Mohna|||||||||||||
 |Tutarkhed|||||||||||||
