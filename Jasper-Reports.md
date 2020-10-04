@@ -44,13 +44,13 @@ All the reports for JNPCT are Aggregated reports. Numbers are shown in the repor
 
 **Criteria/logic for data -** 
 
-https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdXjHHmIoAiLCe_ok8/edit#gid=1955342939
+
 
 **Title of report in Jasper -**  [Child and Maternal Death](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_and_Maternal_Death&standAlone=true)
 
 **Filters -** 
 
-Start date and End date - On enrolment
+Start date and End date - On date of death
 
 PHC - Name of PHCs to apply filter 
 
@@ -296,19 +296,21 @@ Exited -
 
 **Criteria/logic for data -** 
 
+https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdXjHHmIoAiLCe_ok8/edit#gid=1955342939
+
 **Title of report in Jasper -** [Registration of pregnant women](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FRegistration_of_pregnant_women&standAlone=true)
 
 **Filters -** 
 
-Start date and End date - 
+Start date and End date - On enrolment
 
-PHC - 
+PHC - Name of PHCs 
 
-Subcenter - 
+Subcenter - Name of subcenters
 
-Village - 
+Village - Name of villages
 
-Exited - 
+Exited - Exit/Non-exit, user can apply this filter to know many exited or non-exited women.
 
 ## 16. Status of anaemia among registered ANC and PNC
 
