@@ -298,6 +298,14 @@ Exited -
 
 https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdXjHHmIoAiLCe_ok8/edit#gid=1955342939
 
+| PHC | 1st Trimester | 2nd Trimester | 3rd Trimester | Total |
+|-----|---------------|---------------|---------------|-------|
+|Sildha| Number of women enrolled in pregnancy program in their first trimester of pregnancy| Number of women enrolled in pregnancy program in their second trimester of pregnancy| Number of women enrolled in pregnancy program in their second trimester of pregnancy| Total women enrolled in pregnancy program|
+|Rohiyal|||||
+|Mohna|||||
+|Tutarkhed|||||
+|Total|||||
+
 **Title of report in Jasper -** [Registration of pregnant women](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FRegistration_of_pregnant_women&standAlone=true)
 
 **Filters -** 
