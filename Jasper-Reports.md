@@ -136,37 +136,59 @@ Exited - filter for exited/non-exited children
 
 **Criteria/logic for data -** 
 
+https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdXjHHmIoAiLCe_ok8/edit#gid=1947729321
+
+|PHC|Total number of children 0-59days children|Low Birth weight|Diarrhoea|Sepsis|Other| 
+|---|------------------------------------------|----------------|---------|------|-----|
+|Sildha|||||
+|Rohiyal||||||
+|Mohna||||||
+|Tutarkhed||||||
+|Total||||||
+
 **Title of report in Jasper -** [Child - Morbidity status within 0-59 days](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild___Morbidity_Status_Within_0_59_Days&standAlone=true)
 
 **Filters -** 
 
-Start date and End date (Mandatory)- 
+Start date and End date (Mandatory)- On DOB of child, age of the child should be <= 60 days.
 
-PHC - 
+PHC - Name of PHCs
 
-Subcenter - 
+Subcenter - Name of Subcenters
 
-Village - 
+Village - Name of villages
 
 ## 5. Child PNC - Not visited within 60 days of birth
 
 **Criteria/logic for data -** 
 
+https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdXjHHmIoAiLCe_ok8/edit#gid=1122930447
+
+|PHC|Total Births|Total unvisited within 60 days|
+|---|------------|------------------------------|
+|Sildha|||
+|Rohiyal|||
+|Mohna|||
+|Tutarkhed|||
+|Total|||
+
 **Title of report in Jasper -** [Child PNC - Not visited within 60 days of birth](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_PNC___Not_Visited_Within_60_Days_of_Birth&standAlone=true)
 
 **Filters -** 
 
-Start date and End date - 
+Start date and End date - On DOB of child.
 
-PHC - 
+PHC - Name of PHCs
 
-Subcenter - 
+Subcenter - Name of Subcenters
 
-Village - 
+Village - Name of villages 
 
 ## 6. Current ANC - Actionable
 
 **Criteria/logic for data -** 
+
+https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdXjHHmIoAiLCe_ok8/edit#gid=767144781&range=A4:G4
 
 **Title of report in Jasper -** [Current ANC - Actionable](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FCurrent_ANC___Actionable&standAlone=true)
 
@@ -185,6 +207,8 @@ Exited -
 ## 7. Delivered women - Achievement
 
 **Criteria/logic for data -** 
+
+https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdXjHHmIoAiLCe_ok8/edit#gid=767144781&range=I4:N4
 
 **Title of report in Jasper -** [Delivered women - Achievement](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FDelivered_Women___Achievement&standAlone=true)
 
