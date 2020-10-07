@@ -190,19 +190,27 @@ Village - Name of villages
 
 https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdXjHHmIoAiLCe_ok8/edit#gid=767144781&range=A4:G4
 
+|PHC|Complete Hospital checkup done|Complete hospital checkup pending|TD vaccine received|
+|---|------------------------------|---------------------------------|-------------------|
+|Sildha||||
+|Rohiyal||||
+| Mohnakavchali||||
+|Tutarkhed||||
+|Total||||
+
 **Title of report in Jasper -** [Current ANC - Actionable](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FCurrent_ANC___Actionable&standAlone=true)
 
 **Filters -** 
 
-Start date and End date - 
+Start date and End date - On date of LMP
 
-PHC - 
+PHC - Name of PHCs
 
-Subcenter - 
+Subcenter - Name of Subcenters
 
-Village - 
+Village - Name of villages 
 
-Exited -
+Exited - filter for exited/non-exited children
 
 ## 7. Delivered women - Achievement
 
@@ -210,35 +218,53 @@ Exited -
 
 https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdXjHHmIoAiLCe_ok8/edit#gid=767144781&range=I4:N4
 
+|PHC|Complete Hospital checkup done|Complete hospital checkup pending|TD vaccine received|
+|---|------------------------------|---------------------------------|-------------------|
+|Sildha||||
+|Rohiyal||||
+| Mohnakavchali||||
+|Tutarkhed||||
+|Total||||
+
 **Title of report in Jasper -** [Delivered women - Achievement](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FDelivered_Women___Achievement&standAlone=true)
 
 **Filters -** 
 
-Start date and End date - 
+Start date and End date - On date of delivery
 
-PHC - 
+PHC - Name of PHCs
 
-Subcenter - 
+Subcenter - Name of Subcenters
 
-Village - 
+Village - Name of villages 
 
-Exited -
+Exited - filter for exited/non-exited children
 
 ## 8. Delivery Care
 
 **Criteria/logic for data -** 
 
+https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdXjHHmIoAiLCe_ok8/edit#gid=1840403879
+
+|PHC|Live birth|Still birth|Total Outcome|Home delivery|Hospital delivery|On the way delivery|Not decided| Total deliveries|At home delivery with Aarogya Saheli|Hospital delivery with Aarogya Saheli|On the way delivery with Aarogya Saheli| Total deliveries with Aarogya Saheli|
+|-----|---------|--------------|-------------------|--------|--------|---------|---------|--------|---------|--------|----------|------------|
+|Sildha||||
+|Rohiyal||||
+| Mohnakavchali||||
+|Tutarkhed||||
+|Total||||
+
 **Title of report in Jasper -** [Delivery Care](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FDelivery_care&standAlone=true)
 
 **Filters -** 
 
-Start date and End date - 
+Start date and End date - Date of delivery
 
-PHC - 
+PHC - Name of PHCs
 
-Subcenter - 
+Subcenter - Name of Subcenters
 
-Village - 
+Village - Name of villages 
 
 ## 9. Delivery care of high-risk pregnancy 
 
