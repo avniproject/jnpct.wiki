@@ -270,6 +270,10 @@ Village - Name of villages
 
 **Criteria/logic for data -** 
 
+https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdXjHHmIoAiLCe_ok8/edit#gid=2095067678
+
+
+
 **Title of report in Jasper -** [Delivery care of High-risk Pregnancy](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FDelivery_care_of_High_risk_Pregnancy&standAlone=true)
 
 **Filters -** 
