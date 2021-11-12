@@ -6,7 +6,7 @@ Report Link - [https://reporting-jasper.avniproject.org/jasperserver/flow.html?_
 
 **## Report List**
 
-1. [REGISTRATION OF MOTHERS](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FRegistration_of_pregnant_women&standAlone=true)
+1. [Registration of Pregnant Woman](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FRegistration_of_pregnant_women&standAlone=true)
 
 2. [CURRENT ANC - actionable ](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FCurrent_ANC___Actionable&standAlone=true)
 
