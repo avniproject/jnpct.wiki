@@ -278,12 +278,12 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|||
-|||
-|||
-|||
-|||
-|||
+|PHC||
+|KMC given - Numbers||
+|KMC given - Proportion||
+|Left Without KMC - Number||
+|Left Without KMC - Proportion||
+|Number of children with LBW||
 |||
 |||
 |||
