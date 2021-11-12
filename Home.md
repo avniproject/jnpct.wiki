@@ -39,3 +39,29 @@ Report Link - [https://reporting-jasper.avniproject.org/jasperserver/flow.html?_
 16. [Child - Not visited within 60 days of birth](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_PNC___Not_Visited_Within_60_Days_of_Birth&standAlone=true)
 
 17. [Task generated and task completed](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FTask_generated_and_task_completed&standAlone=true)
+
+## 1. Registration of Pregnant Woman
+
+**Criteria / Logic for data:**
+
+
+
+**Title of Report in Metabase:** [Registration of Pregnant Woman](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FRegistration_of_pregnant_women&standAlone=true)
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|:--------|--|
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
