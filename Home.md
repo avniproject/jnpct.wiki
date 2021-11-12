@@ -284,15 +284,8 @@ Exit Status
 |Left Without KMC - Number||
 |Left Without KMC - Proportion||
 |Number of children with LBW||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
 
-Line List for this Report
+[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FLinelist_for_KMC_Care&PARAM_MANDATORY_START_DATE=2021-09-14T00%3A00%3A00&PARAM_MANDATORY_DATE_END=2021-11-12T00%3A00%3A00&PARAM_DYNAMIC_WHERE=and+%22PHC%22+%3D+%27Mohnakavchali%27+and+kmc_given+%3D+%27No%27&_eventId_drillReport=&_flowExecutionKey=e191s2&reportLocale=en_GB)
 
 **Filters:**
 
