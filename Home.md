@@ -207,21 +207,21 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|PHC||
+|Height <145 cm||
+|Age < 18 Yrs.||
+|BMI <16||
+|MUAC <18.5||
+|Hb <7gm % DURING ANC||
+|Gravida > 4||
+|APH||
+|Sickle Cell Disease||
+|Twins||
+|Placenta Previa||
+|LSCS||
+|High BP||
 
-Line List for this Report
+[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FDelivery_care_of_High_risk_Pregnancy_Linelist&PARAM_DYNAMIC_WHERE=+%22PHC%22%3D+%27Mohnakavchali%27+and+danger_sign+like+%27%25APH%25%27&_eventId_drillReport=&_flowExecutionKey=e185s2&reportLocale=en_GB)
 
 **Filters:**
 
@@ -245,21 +245,16 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|PHC||
+|Total Live Birth||
+|Grade according to WHO growth chart of birth weight - Severely underweight||
+|Grade according to WHO growth chart of birth weight - Moderatelt underweight||
+|Grade according to WHO growth chart of birth weight - Normal||
+|Newborn with ≥2500gm birth weight||
+|Newborn with 2001gm -2499gm birth weight||
+|Newborn with ≤1500gm birth weight||
 
-Line List for this Report
+[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FLinelist_for_Newborn_care&PARAM_DYNAMIC_WHERE=and+%22PHC%22+%3D+%27Mohnakavchali%27+and+lt_or_eq_1_point_5_gm+%3E+0&_eventId_drillReport=&_flowExecutionKey=e188s2&reportLocale=en_GB)
 
 **Filters:**
 
