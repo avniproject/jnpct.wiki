@@ -6,39 +6,39 @@ Report Link - [https://reporting-jasper.avniproject.org/jasperserver/flow.html?_
 
 ##  Report List
 
-1. Registration of Pregnant Woman
+1. [Registration of Pregnant Woman](https://github.com/avniproject/jnpct/wiki#1-registration-of-pregnant-woman)
 
-2. Current ANC - actionable
+2. [Current ANC - actionable](https://github.com/avniproject/jnpct/wiki#2-current-anc---actionable)
 
-3. Delivered Women - Achievement
+3. [Delivered Women - Achievement](https://github.com/avniproject/jnpct/wiki#3-delivered-women---achievement)
 
-4. Status of anemia among registered ANC and PNC
+4. [Status of anemia among registered ANC and PNC](https://github.com/avniproject/jnpct/wiki#4-status-of-anemia-among-registered-anc-and-pnc)
 
-5. Delivery Care
+5. [Delivery Care](https://github.com/avniproject/jnpct/wiki#5-delivery-care)
 
-6. Delivery Care of High Risk
+6. [Delivery Care of High Risk](https://github.com/avniproject/jnpct/wiki#6-delivery-care-of-high-risk)
 
-7. Newborn Care
+7. [Newborn Care](https://github.com/avniproject/jnpct/wiki#7-newborn-care)
 
-8. KMC Care
+8. [KMC Care](https://github.com/avniproject/jnpct/wiki#8-kmc-care)
 
-9. Child Growth Monitoring
+9. [Child Growth Monitoring](https://github.com/avniproject/jnpct/wiki#9-child-growth-monitoring)
 
-10. Child Growth Monitoring (7 months to 5 years)
+10. [Child Growth Monitoring (7 months to 5 years)](https://github.com/avniproject/jnpct/wiki#10-child-growth-monitoring-7-months-to-5-years)
 
-11. Child and Maternal Death
+11. [Child and Maternal Death](https://github.com/avniproject/jnpct/wiki#11-child-and-maternal-death)
 
-12. High-risk Delivery Care
+12. [High-risk Delivery Care](https://github.com/avniproject/jnpct/wiki#12-high-risk-delivery-care)
 
-13. Expectant Mothers with Number of Risks
+13. [Expectant Mothers with Number of Risks](https://github.com/avniproject/jnpct/wiki#13-expectant-mothers-with-number-of-risks)
 
-14. Growth Monitoring(nutritional status)
+14. [Growth Monitoring(nutritional status)](https://github.com/avniproject/jnpct/wiki#14-growth-monitoringnutritional-status)
 
-15. Child - Morbidity Status Within 0-59 Days
+15. [Child - Morbidity Status Within 0-59 Days](https://github.com/avniproject/jnpct/wiki#15-child---morbidity-status-within-0-59-days)
 
-16. Child - Not visited within 60 days of birth
+16. [Child - Not visited within 60 days of birth](https://github.com/avniproject/jnpct/wiki#16-child---not-visited-within-60-days-of-birth)
 
-17. Task generated and task completed
+17. [Task generated and task completed](https://github.com/avniproject/jnpct/wiki#17-task-generated-and-task-completed)
 
 ## 1. Registration of Pregnant Woman
 
