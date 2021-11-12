@@ -60,6 +60,16 @@ Report Link - [https://reporting-jasper.avniproject.org/jasperserver/flow.html?_
 
 **Filters:**
 
+Start date and End Date - 
+
+PHC 
+
+Subcenter
+
+Village
+
+Exit Status
+
 ## 2. Current ANC - actionable
 
 **Criteria / Logic for data:**
@@ -70,23 +80,24 @@ Report Link - [https://reporting-jasper.avniproject.org/jasperserver/flow.html?_
 
 |Column|Description|
 |:--------|--|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|PHC||
+|Complete Hospital Checkup Done	||
+|Complete Hospital Checkup Pending||
+|TD Vaccine Received||
 
-
+[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FLinelist_for_ANC&PARAM_DYNAMIC_WHERE=and+TRUNC%28DATE_PART%28%27day%27%2C++now%28%29+-+TO_TIMESTAMP%28%22LMP%22%2C%27dd-mm-yyyy%27%29%29%2F7%29+%3E%3D32+and+%22Complete+hospital+checkup+done%22+%3D+%27Yes%27+and+delivery_reported+is+null&PARAM_PHC_NAME=Mohnakavchali&_eventId_drillReport=&_flowExecutionKey=e173s2&reportLocale=en_GB)
 
 **Filters:**
+
+Start date and End Date - 
+
+PHC 
+
+Subcenter
+
+Village
+
+Exit Status
 
 ## 3. Delivered Women - Achievement
 
@@ -98,19 +109,24 @@ Report Link - [https://reporting-jasper.avniproject.org/jasperserver/flow.html?_
 
 |Column|Description|
 |:--------|--|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|PHC||
+|Complete Hospital Checkup Done	||
+|Complete Hospital Checkup Pending||
+|TD Vaccine Received||
+
+[Line List of this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FLinelist_for_Mother_PNC&PARAM_DYNAMIC_WHERE=&PARAM_PHC_NAME=Sildha&PARAM_DYNAMIC_INNER_WHERE=+and+exists%28select+%22Enc.Complete+hospital+checkup+done%22+from+jnpct_anc_combined_visit_view+anc+where+pnc.%22Ind.Id%22+%3D+anc.%22Ind.Id%22+and+%22Enc.Complete+hospital+checkup+done%22+%3D+%27Yes%27%29&_eventId_drillReport=&_flowExecutionKey=e170s2&reportLocale=en_GB)
+
+**Filters:**
+
+Start date and End Date - 
+
+PHC 
+
+Subcenter
+
+Village
+
+Exit Status
 
 ## 4. Status of anemia among registered ANC and PNC
 
@@ -122,20 +138,27 @@ Report Link - [https://reporting-jasper.avniproject.org/jasperserver/flow.html?_
 
 |Column|Description|
 |:--------|--|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|PHC||
+|Severe anemia	- ANC||
+|Severe anemia	- PNC||
+|Moderate anemia - ANC||
+|Moderate anemia - PNC||
+|Mild anemia - ANC||
+|Mild anemia - PNC||
 
+[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FLinelist_for_Mother_PNC&PARAM_DYNAMIC_WHERE=and+%22H.B%22%3A%3ANumeric+between+7+and+9.9&_eventId_drillReport=&_flowExecutionKey=e176s2&reportLocale=en_GB)
+
+**Filters:**
+
+Start date and End Date - 
+
+PHC 
+
+Subcenter
+
+Village
+
+Exit Status
 
 ## 5. Delivery Care
 
@@ -147,20 +170,32 @@ Report Link - [https://reporting-jasper.avniproject.org/jasperserver/flow.html?_
 
 |Column|Description|
 |:--------|--|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|PHC||
+|Delivery outcome - Live birth||
+|Delivery outcome - Still birth||
+|Delivery outcome - Total||
+|Place of delivery - Home||
+|Place of delivery - Hospita||
+|Place of delivery - On way||
+|Place of delivery - Total||
+|Presence of Arogya Shaheli - Home||
+|Presence of Arogya Shaheli - Hospital||
+|Presence of Arogya Shaheli - On way||
+|Presence of Arogya Shaheli - Total||
 
+[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FDelivery_line_list&PARAM_DYNAMIC_WHERE=and+phc+%3D+%27Mohnakavchali%27+and+delivery_place+%3D+%27On+the+way%27&_eventId_drillReport=&_flowExecutionKey=e179s2&reportLocale=en_GB)
+
+**Filters:**
+
+Start date and End Date - 
+
+PHC 
+
+Subcenter
+
+Village
+
+Exit Status
 
 ## 6. Delivery Care of High Risk
 
@@ -186,6 +221,20 @@ Report Link - [https://reporting-jasper.avniproject.org/jasperserver/flow.html?_
 |||
 |||
 
+Line List for this Report
+
+**Filters:**
+
+Start date and End Date - 
+
+PHC 
+
+Subcenter
+
+Village
+
+Exit Status
+
 ## 7. Newborn Care
 
 **Criteria / Logic for data:**
@@ -209,6 +258,20 @@ Report Link - [https://reporting-jasper.avniproject.org/jasperserver/flow.html?_
 |||
 |||
 |||
+
+Line List for this Report
+
+**Filters:**
+
+Start date and End Date - 
+
+PHC 
+
+Subcenter
+
+Village
+
+Exit Status
 
 ## 8. KMC Care
 
@@ -234,6 +297,20 @@ Report Link - [https://reporting-jasper.avniproject.org/jasperserver/flow.html?_
 |||
 |||
 
+Line List for this Report
+
+**Filters:**
+
+Start date and End Date - 
+
+PHC 
+
+Subcenter
+
+Village
+
+Exit Status
+
 ## 9. Child Growth Monitoring
 
 **Criteria / Logic for data:**
@@ -257,6 +334,20 @@ Report Link - [https://reporting-jasper.avniproject.org/jasperserver/flow.html?_
 |||
 |||
 |||
+
+Line List for this Report
+
+**Filters:**
+
+Start date and End Date - 
+
+PHC 
+
+Subcenter
+
+Village
+
+Exit Status
 
 ## 10. Child Growth Monitoring (7 months to 5 years)
 
@@ -282,6 +373,20 @@ Report Link - [https://reporting-jasper.avniproject.org/jasperserver/flow.html?_
 |||
 |||
 
+Line List for this Report
+
+**Filters:**
+
+Start date and End Date - 
+
+PHC 
+
+Subcenter
+
+Village
+
+Exit Status
+
 ## 11. Child and Maternal Death
 
 **Criteria / Logic for data:**
@@ -305,6 +410,20 @@ Report Link - [https://reporting-jasper.avniproject.org/jasperserver/flow.html?_
 |||
 |||
 |||
+
+Line List for this Report
+
+**Filters:**
+
+Start date and End Date - 
+
+PHC 
+
+Subcenter
+
+Village
+
+Exit Status
 
 ## 12. High-risk Delivery Care
 
@@ -331,6 +450,20 @@ Report Link - [https://reporting-jasper.avniproject.org/jasperserver/flow.html?_
 |||
 |||
 
+Line List for this Report
+
+**Filters:**
+
+Start date and End Date - 
+
+PHC 
+
+Subcenter
+
+Village
+
+Exit Status
+
 ## 13. Expectant Mothers with Number of Risks
 
 **Criteria / Logic for data:**
@@ -354,6 +487,20 @@ Report Link - [https://reporting-jasper.avniproject.org/jasperserver/flow.html?_
 |||
 |||
 |||
+
+Line List for this Report
+
+**Filters:**
+
+Start date and End Date - 
+
+PHC 
+
+Subcenter
+
+Village
+
+Exit Status
 
 ## 14. Growth Monitoring(nutritional status)
 
@@ -379,6 +526,20 @@ Report Link - [https://reporting-jasper.avniproject.org/jasperserver/flow.html?_
 |||
 |||
 
+Line List for this Report
+
+**Filters:**
+
+Start date and End Date - 
+
+PHC 
+
+Subcenter
+
+Village
+
+Exit Status
+
 ## 15. Child - Morbidity Status Within 0-59 Days
 
 **Criteria / Logic for data:**
@@ -402,6 +563,20 @@ Report Link - [https://reporting-jasper.avniproject.org/jasperserver/flow.html?_
 |||
 |||
 |||
+
+Line List for this Report
+
+**Filters:**
+
+Start date and End Date - 
+
+PHC 
+
+Subcenter
+
+Village
+
+Exit Status
 
 ## 16. Child - Not visited within 60 days of birth
 
@@ -427,6 +602,20 @@ Report Link - [https://reporting-jasper.avniproject.org/jasperserver/flow.html?_
 |||
 |||
 
+Line List for this Report
+
+**Filters:**
+
+Start date and End Date - 
+
+PHC 
+
+Subcenter
+
+Village
+
+Exit Status
+
 ## 17. Task generated and task completed
 
 **Criteria / Logic for data:**
@@ -450,3 +639,17 @@ Report Link - [https://reporting-jasper.avniproject.org/jasperserver/flow.html?_
 |||
 |||
 |||
+
+Line List for this Report
+
+**Filters:**
+
+Start date and End Date - 
+
+PHC 
+
+Subcenter
+
+Village
+
+Exit Status
