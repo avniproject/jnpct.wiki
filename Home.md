@@ -46,23 +46,19 @@ Report Link - [https://reporting-jasper.avniproject.org/jasperserver/flow.html?_
 
 **Title of Report in Jasper:** [Registration of Pregnant Woman](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FRegistration_of_pregnant_women&standAlone=true)
 
-**Columns (along with logic for columns except the basic ones):**
+**Columns (along with logic for columns except for the basic ones):**
 
 |Column|Description|
 |:--------|--|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|PHC||
+|First Trimester||
+|Second trimester||
+|Third trimester||
+|Total||
+
+[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FLinelist_for_ANC&PARAM_DYNAMIC_WHERE=and+pregnancy_week+between+0+and+12&_eventId_drillReport=&_flowExecutionKey=e161s2&reportLocale=en_GB)
+
+**Filters:**
 
 ## 2. Current ANC - actionable
 
@@ -87,6 +83,10 @@ Report Link - [https://reporting-jasper.avniproject.org/jasperserver/flow.html?_
 |||
 |||
 |||
+
+
+
+**Filters:**
 
 ## 3. Delivered Women - Achievement
 
