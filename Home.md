@@ -309,21 +309,17 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|PHC||
+|Children at 0-6 months	- Current||
+|Children at 0-6 months	- Normal||
+|Children at 0-6 months	- Moderately underweight||
+|Children at 0-6 months	- Underweight||
+|Children at 7 months - Current||
+|Children at 7 months - Normal||
+|Children at 7 months - SAM||
+|Children at 7 months - MAM||
 
-Line List for this Report
+[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FLinelist_for_child_growth_monitoring&PARAM_DYNAMIC_WHERE=and+%22PHC%22+%3D+%27Mohnakavchali%27+and+%22Age+in+months%22+between+6+and+6.5&_eventId_drillReport=&_flowExecutionKey=e194s2&reportLocale=en_GB)
 
 **Filters:**
 
@@ -347,21 +343,23 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|PHC||
+|Total children 7 months to 5 years||
+|Latest grade - Normal||
+|Latest grade - SAM||
+|Latest grade - MAM||
+|Removed from SAM||
+|Added to SAM||
+|CMTC referred child - State Hospital||
+|CMTC referred child - SRH||
+|CMTC referred child - CHC Pindval||
+|CMTC referred child - CHC KAPRADA||
+|CMTC referred child - PHC hospital||
+|CMTC referred child - Private Hospital||
+|CMTC referred child - CHC NANAPONDHA||
+|CMTC referred child - Total||
 
-Line List for this Report
+[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FLinelist_for_child_grwoth_monitoring_7_month_to_5_years&PARAM_DYNAMIC_WHERE=and+%22PHC%22+%3D+%27Mohnakavchali%27+and+%22Place+of+referral%22+like+%27%25State+hospital%25%27++and+visit_number%3D1+&_eventId_drillReport=&_flowExecutionKey=e197s2&reportLocale=en_GB)
 
 **Filters:**
 
@@ -385,21 +383,13 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|PHC||
+|Neonatal Death||
+|Infant Death||
+|Child Death||
+|Maternal Death||
 
-Line List for this Report
+[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FChild___Program_Exit_Linelist&PARAM_PHC_NAME=Rohiyal+jangal&Exited=&PARAM_DYNAMIC_WHERE=and+reason_for_exit+%3D+%27Child+Death%27+and+date_part%28%27day%27%2C+date_of_death%3A%3Atimestamp+-+to_date%28%22Date+of+birth%22%2C+%27dd-mm-yyyy%27%29%3A%3Atimestamp%29+%3C%3D+365&_eventId_drillReport=&_flowExecutionKey=e200s2&reportLocale=en_GB)
 
 **Filters:**
 
@@ -419,26 +409,25 @@ Exit Status
 
 **Title of Report in Jasper:** [High-risk Delivery Care](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FHigh_Risk_Delivery_Care&standAlone=true)
 
-
 **Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
 |:--------|--|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|PHC||
+|Height <145 cm	||
+|Age < 18 Yrs.||
+|BMI <16||
+|MUAC <18.5||
+|Hb <7gm % DURING ANC||
+|Gravida > 4||
+|APH||
+|Sickle Cell disease||
+|Twins||
+|Placenta Previa||
+|LSCS||
+|High BP||
 
-Line List for this Report
+[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FDelivery_care_of_High_risk_Pregnancy_Linelist&PARAM_DYNAMIC_WHERE=+%22PHC%22%3D+%27Mohnakavchali%27+and+danger_sign+like+%27%25APH%25%27&_eventId_drillReport=&_flowExecutionKey=e203s2&reportLocale=en_GB)
 
 **Filters:**
 
@@ -462,21 +451,12 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|PHC||
+|Only one risk||
+|2-3 risks present||
+|More than 3 risks present||
 
-Line List for this Report
+[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FLinelist_for_Expectant_Mothers&PARAM_DYNAMIC_WHERE=+%22PHC%22%3D+%27Mohnakavchali%27+and+total_no_of_risks+%3E+3&_eventId_drillReport=&_flowExecutionKey=e206s2&reportLocale=en_GB)
 
 **Filters:**
 
@@ -500,21 +480,19 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|PHC||
+|Total no. of Children||
+|SAM||
+|MAM||
+|Normal||
+|SAM to MAM||
+|MAM to Normal||
+|MAM to SAM||
+|Normal to MAM||
+|Normal to SAM||
+|SAM since last 6 Months||
 
-Line List for this Report
+[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FGrowth_Monitoring_nutritional_status__Linelist&PARAM_DYNAMIC_WHERE=+phc+%3D+%27Mohnakavchali%27+and+normal_visit_two+%3D+%27Yes%27+and+%28nutritional_status+%3D+%27MAM%27+and+visit_number+%3D+1%29&_eventId_drillReport=&_flowExecutionKey=e209s2&reportLocale=en_GB)
 
 **Filters:**
 
@@ -538,7 +516,7 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|||
+|PHC||
 |||
 |||
 |||
