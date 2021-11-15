@@ -554,22 +554,11 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|PHC||
+|Total Birth||
+|Total Unvisited Within 60 Days||
 
-Line List for this Report
-
+[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FChild_PNC_Linelist&PARAM_DATE_START=2021-09-17T11%3A17%3A18&PARAM_DATE_END=2021-11-15T11%3A17%3A18&PARAM_PHC_NAME=Rohiyal+jangal&Exited=&PARAM_DYNAMIC_WHERE=&_eventId_drillReport=&_flowExecutionKey=e215s2&reportLocale=en_GB)
 **Filters:**
 
 Start date and End Date - 
@@ -592,22 +581,29 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|PHC||
+|ANC - Task generated||
+|ANC - Task Completed||
+|PNC - Task generated||
+|PNC - Task Completed||
+|SAM CHILDRENS(7 months - 5 years) - Task generated||
+|SAM CHILDRENS(7 months - 5 years) - Task Completed||
+|MAM CHILDRENS(7 months - 5 years) - Task generated||
+|MAM CHILDRENS(7 months - 5 years) - Task Completed||
+|NORMAL CHILDRENS(7 months - 5 years) - Task generated||
+|NORMAL CHILDRENS(7 months - 5 years) - Task Completed||
+|No Status - Task generated||
+|No Status - Task Completed||
+|Severely  Malnurished Children - Task generated||
+|Severely  Malnurished Children - Task completed||
+|Moderate Children - Task generated||
+|Moderate Children - Task completed||
+|Normal Grade Children - Task generated||
+|Normal Grade Children - Task completed||
+|No Status - Task generated||
+|No Status - Task Completed||
 
-Line List for this Report
-
+[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FTask_generated_child_grade&PARAM_DYNAMIC_WHERE=phc++%3D+%27Mohnakavchali%27+and+f_previous_status+%3D+%27Severely+Underweight%27&_eventId_drillReport=&_flowExecutionKey=e216s2&reportLocale=en_GB)
 **Filters:**
 
 Start date and End Date - 
