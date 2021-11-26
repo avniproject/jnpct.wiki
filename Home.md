@@ -1,8 +1,10 @@
 # Reports for Jashoda Narottam Public Charitable Trust
 
-For JNPCT reports are set up on JasperReports. JasperReports is an open-source Java reporting tool that can write to a variety of reports.
+For JNPCT reports are set up on JasperReports. JasperReports is an open-source Java reporting tool that can write a variety of reports.
 
 Report Link - [https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=searchFlow](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=searchFlow)
+
+Requirement Document - https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdXjHHmIoAiLCe_ok8/edit#gid=1955342939
 
 ##  Report List
 
