@@ -52,11 +52,11 @@ Requirement Document - https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdX
 
 |Column|Description|
 |:--------|--|
-|PHC||
-|First Trimester||
-|Second trimester||
-|Third trimester||
-|Total||
+|PHC|Name of PHCs in the program area|
+|First Trimester|Number of women enrolled in pregnancy program in their first trimester of pregnancy. 1st trimester period 1-3 months of pregnancy|
+|Second trimester|Number of women enrolled in pregnancy program in their second trimester of pregnancy. 2nd trimester - 4-6 months of pregnancy|
+|Third trimester|Number of women enrolled in pregnancy program in their second trimester of pregnancy.3rd trimester - 7-9 months of pregnancy|
+|Total|Total women enrolled in pregnancy program|
 
 [Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FLinelist_for_ANC&PARAM_DYNAMIC_WHERE=and+pregnancy_week+between+0+and+12&_eventId_drillReport=&_flowExecutionKey=e161s2&reportLocale=en_GB)
 
@@ -64,13 +64,13 @@ Requirement Document - https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdX
 
 Start date and End Date - 
 
-PHC 
+PHC: List of PHCs
 
-Subcenter
+Subcenter: List of subcenters
 
-Village
+Village: List of villages
 
-Exit Status
+Exit Status: Yes/No
 
 ## 2. Current ANC - actionable
 
@@ -82,24 +82,24 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|PHC||
-|Complete Hospital Checkup Done	||
-|Complete Hospital Checkup Pending||
-|TD Vaccine Received||
+|PHC|Name of PHCs in the program area|
+|Complete Hospital Checkup Done	|Number of pregnant women in 32 weeks of pregnancy and ANC done for them.|
+|Complete Hospital Checkup Pending|Number of pregnant women in 32 weeks of pregnancy and ANC checkup not done|
+|TD Vaccine Received|Number of pregnant women in 32 weeks of pregnancy and TD vaccine are given|
 
 [Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FLinelist_for_ANC&PARAM_DYNAMIC_WHERE=and+TRUNC%28DATE_PART%28%27day%27%2C++now%28%29+-+TO_TIMESTAMP%28%22LMP%22%2C%27dd-mm-yyyy%27%29%29%2F7%29+%3E%3D32+and+%22Complete+hospital+checkup+done%22+%3D+%27Yes%27+and+delivery_reported+is+null&PARAM_PHC_NAME=Mohnakavchali&_eventId_drillReport=&_flowExecutionKey=e173s2&reportLocale=en_GB)
 
 **Filters:**
 
-Start date and End Date - 
+Start date and End Date: 32 weeks of pregnancy completed.
 
-PHC 
+PHC: List of PHCs
 
-Subcenter
+Subcenter: List of Subcenters
 
-Village
+Village: List of Villages
 
-Exit Status
+Exit Status: Yes/No
 
 ## 3. Delivered Women - Achievement
 
@@ -111,7 +111,7 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|PHC||
+|PHC|Name of PHCs in the program area|
 |Complete Hospital Checkup Done	||
 |Complete Hospital Checkup Pending||
 |TD Vaccine Received||
@@ -140,7 +140,7 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|PHC||
+|PHC|Name of PHCs in the program area|
 |Severe anemia	- ANC||
 |Severe anemia	- PNC||
 |Moderate anemia - ANC||
@@ -172,7 +172,7 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|PHC||
+|PHC|Name of PHCs in the program area|
 |Delivery outcome - Live birth||
 |Delivery outcome - Still birth||
 |Delivery outcome - Total||
@@ -209,7 +209,7 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|PHC||
+|PHC|Name of PHCs in the program area|
 |Height <145 cm||
 |Age < 18 Yrs.||
 |BMI <16||
@@ -247,7 +247,7 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|PHC||
+|PHC|Name of PHCs in the program area|
 |Total Live Birth||
 |Grade according to WHO growth chart of birth weight - Severely underweight||
 |Grade according to WHO growth chart of birth weight - Moderatelt underweight||
@@ -280,7 +280,7 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|PHC||
+|PHC|Name of PHCs in the program area|
 |KMC given - Numbers||
 |KMC given - Proportion||
 |Left Without KMC - Number||
@@ -311,7 +311,7 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|PHC||
+|PHC|Name of PHCs in the program area|
 |Children at 0-6 months	- Current||
 |Children at 0-6 months	- Normal||
 |Children at 0-6 months	- Moderately underweight||
@@ -345,7 +345,7 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|PHC||
+|PHC|Name of PHCs in the program area|
 |Total children 7 months to 5 years||
 |Latest grade - Normal||
 |Latest grade - SAM||
@@ -385,7 +385,7 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|PHC||
+|PHC|Name of PHCs in the program area|
 |Neonatal Death||
 |Infant Death||
 |Child Death||
@@ -415,7 +415,7 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|PHC||
+|PHC|Name of PHCs in the program area|
 |Height <145 cm	||
 |Age < 18 Yrs.||
 |BMI <16||
@@ -453,7 +453,7 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|PHC||
+|PHC|Name of PHCs in the program area|
 |Only one risk||
 |2-3 risks present||
 |More than 3 risks present||
@@ -482,7 +482,7 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|PHC||
+|PHC|Name of PHCs in the program area|
 |Total no. of Children||
 |SAM||
 |MAM||
@@ -518,14 +518,7 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|PHC||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|PHC|Name of PHCs in the program area|
 |||
 |||
 |||
@@ -556,7 +549,7 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|PHC||
+|PHC|Name of PHCs in the program area|
 |Total Birth||
 |Total Unvisited Within 60 Days||
 
@@ -583,7 +576,7 @@ Exit Status
 
 |Column|Description|
 |:--------|--|
-|PHC||
+|PHC|Name of PHCs in the program area|
 |ANC - Task generated||
 |ANC - Task Completed||
 |PNC - Task generated||
