@@ -112,23 +112,23 @@ Exit Status: Yes/No
 |Column|Description|
 |:--------|--|
 |PHC|Name of PHCs in the program area|
-|Complete Hospital Checkup Done	||
-|Complete Hospital Checkup Pending||
-|TD Vaccine Received||
+|Complete Hospital Checkup Done	|Number of women delivered with complete ANC checkup done|
+|Complete Hospital Checkup Pending|Number of women delivered but complete checkup is pending|
+|TD Vaccine Received|Number of women delivered and received TD vaccine|
 
 [Line List of this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FLinelist_for_Mother_PNC&PARAM_DYNAMIC_WHERE=&PARAM_PHC_NAME=Sildha&PARAM_DYNAMIC_INNER_WHERE=+and+exists%28select+%22Enc.Complete+hospital+checkup+done%22+from+jnpct_anc_combined_visit_view+anc+where+pnc.%22Ind.Id%22+%3D+anc.%22Ind.Id%22+and+%22Enc.Complete+hospital+checkup+done%22+%3D+%27Yes%27%29&_eventId_drillReport=&_flowExecutionKey=e170s2&reportLocale=en_GB)
 
 **Filters:**
 
-Start date and End Date - 
+Start date and End Date - Delivery date
 
-PHC 
+PHC: List of PHCs
 
-Subcenter
+Subcenter: List of subcenters
 
-Village
+Village: List of villages
 
-Exit Status
+Exit Status: Yes/No
 
 ## 4. Status of anemia among registered ANC and PNC
 
@@ -136,31 +136,31 @@ Exit Status
 
 **Title of Report in Jasper:** [Status of anemia among registered ANC and PNC](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FStatus_of_anemia_among_registered_ANC__and_PNC&standAlone=true)
 
-**Columns (along with logic for columns except the basic ones):**
+**Columns (along with logic for columns except for the basic ones):**
 
 |Column|Description|
 |:--------|--|
 |PHC|Name of PHCs in the program area|
-|Severe anemia	- ANC||
-|Severe anemia	- PNC||
-|Moderate anemia - ANC||
-|Moderate anemia - PNC||
-|Mild anemia - ANC||
-|Mild anemia - PNC||
+|Severe anaemia	- ANC|Women with severe anaemia (HB<7 gms) and in ANC period|
+|Severe anaemia	- PNC|Women with severe anaemia (HB<7 gms) and in PNC period|
+|Moderate anaemia - ANC|Women with moderate anaemia (HB 7-9.99 gms) and in ANC period|
+|Moderate anaemia - PNC|Women with moderate anaemia (HB 7-9.99 gms) and in PNC period|
+|Mild anaemia - ANC|Women with mild anaemia (HB 10-10.9 gms) and in ANC period|
+|Mild anaemia - PNC|Women with mild anaemia (HB 10-10.9 gms) and in PNC period|
 
 [Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FLinelist_for_Mother_PNC&PARAM_DYNAMIC_WHERE=and+%22H.B%22%3A%3ANumeric+between+7+and+9.9&_eventId_drillReport=&_flowExecutionKey=e176s2&reportLocale=en_GB)
 
 **Filters:**
 
-Start date and End Date - 
+Start date and End Date: Encounter date
 
-PHC 
+PHC: List of PHCs
 
-Subcenter
+Subcenter: List of subcenters
 
-Village
+Village: List of villages
 
-Exit Status
+Exit Status: Yes/No
 
 ## 5. Delivery Care
 
@@ -168,7 +168,7 @@ Exit Status
 
 **Title of Report in Jasper:** [Delivery Care](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FDelivery_care&standAlone=true)
 
-**Columns (along with logic for columns except the basic ones):**
+**Columns (along with logic for columns except for the basic ones):**
 
 |Column|Description|
 |:--------|--|
