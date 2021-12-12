@@ -211,6 +211,217 @@ This report shows the data of delivery where the pregnancy was a high-risk pregn
 
 **Title of Report in Jasper:** [Delivery Care of High Risk](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FDelivery_care_of_High_risk_Pregnancy&standAlone=true)
 
+**Columns (along with logic for columns except for the basic ones):**
+
+|Column|Description|
+|:--------|--|
+|PHC|Name of PHCs in the program area|
+|Total No. OF Pregnant women|Number of women enrolled in pregnancy program|
+|Total no. of HIGH-RisK pregnant women|Number of pregnant women with any high risk|
+|Number of delivery of High-risk pregnant women|Number of deliveries with high-risk women|
+|No. of Hospital Delivery of high-risk pregnant women|Number of deliveries in hospital of high-risk women|
+|No. of Home Delivery of high-risk pregnant women|Number of home deliveries of high-risk women|
+|No. of on Way Delivery of high-risk pregnant women|Number of on the way deliveries of high-risk women|
+|Total Hospital Checkup Done during ANC of high-risk pregnant women|Number of total health checkups done for high risk pregnant women|
+|Hospital Checkup Pending of high-risk pregnant women at 32 weeks of pregnacy|Number of health check-ups done at 32 weeks of pregnancy(on time) for high-risk pregnant women|
+|Presence of Arogya Shaheli - Home|Total high-risk deliveries at home in presence of Arogya Saheli|
+|Presence of Arogya Shaheli - Hospital|Total high-risk deliveries at hospital in presence of Arogya Saheli|
+|Presence of Arogya Shaheli - Total|Total high risk deliveries done in presence of Arogya Saheli|
+
+[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FDelivery_care_of_High_risk_Pregnancy_Linelist&PARAM_DYNAMIC_WHERE=+%22PHC%22%3D+%27Mohnakavchali%27+and+checkup+%3D+%27Yes%27+and+risk_status%3D%27High+Risk%27&_eventId_drillReport=&_flowExecutionKey=e33s2&reportLocale=en_GB)
+
+**Filters:**
+
+Start date and End Date - Delivery date
+
+PHC - List of PHCs
+
+Subcenter - List of Subcenters
+
+Village - List of Villages
+
+Exit Status - Yes/No
+
+## 7. Newborn Care
+
+**Criteria / Logic for data:**
+This report shows the newborn data related to weight and grade.
+
+**Title of Report in Jasper:** [Newborn Care](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FNewborn_care&standAlone=true)
+
+**Columns (along with logic for columns except for the basic ones):**
+
+|Column|Description|
+|:--------|--|
+|PHC|Name of PHCs in the program area|
+|Total Live Birth|Total number of live births in the area|
+|Grade according to WHO growth chart of birth weight - Severely underweight|Number of newborns severely underweight|
+|Grade according to WHO growth chart of birth weight - Moderately underweight|Number of newborns moderately underweight|
+|Grade according to WHO growth chart of birth weight - Normal|Number of newborns with normal weight|
+|Newborn with ≥2500gm birth weight|Number of newborn with birth weight >=2500 gms|
+|Newborn with 2001gm -2499gm birth weight|Number of newborn with birth weight 2001-2499 gms|
+|Newborn with ≤1500gm birth weight|Number of newborn with birth weight <= 1500 gms|
+
+[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FLinelist_for_Newborn_care&PARAM_DYNAMIC_WHERE=and+%22PHC%22+%3D+%27Mohnakavchali%27+and+lt_or_eq_1_point_5_gm+%3E+0&_eventId_drillReport=&_flowExecutionKey=e188s2&reportLocale=en_GB)
+
+**Filters:**
+
+Start date and End Date - Delivery form
+
+PHC - List of PHCs
+
+Subcenter - List of Subcentes
+
+Village - List of villages
+
+Exit Status - Yes/No
+
+## 8. KMC Care
+
+**Criteria / Logic for data:**
+This report shows the KMC care data for low birth weight children.
+
+**Title of Report in Jasper:** [KMC Care](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FKMC_Care&standAlone=true)
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|:--------|--|
+|PHC|Name of PHCs in the program area|
+|KMC given - Numbers|Number of children received the KMC|
+|KMC given - Proportion|% of children received KMC|
+|Left Without KMC - Number|Number of children who are eligible for KMC but did not get|
+|Left Without KMC - Proportion|% of children who are eligible for KMC but did not get|
+|Number of children with LBW|Number of children with low birth weight|
+
+[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FLinelist_for_KMC_Care&PARAM_MANDATORY_START_DATE=2021-09-14T00%3A00%3A00&PARAM_MANDATORY_DATE_END=2021-11-12T00%3A00%3A00&PARAM_DYNAMIC_WHERE=and+%22PHC%22+%3D+%27Mohnakavchali%27+and+kmc_given+%3D+%27No%27&_eventId_drillReport=&_flowExecutionKey=e191s2&reportLocale=en_GB)
+
+**Filters:**
+
+Start date and End Date - 
+
+PHC - List of PHCs
+
+Subcenter - List of Subcenters
+
+Village - List of villages
+
+Exit Status - Yes/No
+
+## 9. Child Growth Monitoring
+
+**Criteria / Logic for data:**
+This report shows the data of children's growth based on WHO standards (with age <=7 months)
+
+**Title of Report in Jasper:** [Child Growth Monitoring](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_growth_monitoring&standAlone=true)
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|:--------|--|
+|PHC|Name of PHCs in the program area|
+|Children at 0-6 months	- Current|Number of children currently between the age 0-6 months|
+|Children at 0-6 months	- Normal|Number of children currently between the age 0-6 months and grade is normal|
+|Children at 0-6 months	- Moderately underweight|Number of children currently between the age 0-6 months and grade is moderately underweight|
+|Children at 0-6 months	- Severely Underweight|Number of children currently between the age 0-6 months and grade is severely underweight|
+|Children at 7 months - Current|Number of children currently at 7th month|
+|Children at 7 months - Normal|Number of children currently at 7th month and grade is Normal|
+|Children at 7 months - SAM|Number of children currently at 7th month and grade is SAM|
+|Children at 7 months - MAM|Number of children currently at 7th month and grade is MAM|
+
+[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FLinelist_for_child_growth_monitoring&PARAM_DYNAMIC_WHERE=and+%22PHC%22+%3D+%27Mohnakavchali%27+and+%22Age+in+months%22+between+6+and+6.5&_eventId_drillReport=&_flowExecutionKey=e194s2&reportLocale=en_GB)
+
+**Filters:**
+
+Start date and End Date - Encounter date
+
+PHC - List of PHCs
+
+Subcenter - List of Subcenters
+
+Village - List of villages
+
+Exit Status - Yes/No
+
+## 10. Child Growth Monitoring (7 months to 5 years)
+
+**Criteria / Logic for data:**
+This report shows the data of children's growth based on WHO standards (with age between 7 months to 5 years)
+
+**Title of Report in Jasper:** [Child Growth Monitoring (7 months to 5 years)](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_growth_monitoring_7_month_to_5_year_&standAlone=true)
+
+**Columns (along with logic for columns except for the basic ones):**
+
+|Column|Description|
+|:--------|--|
+|PHC|Name of PHCs in the program area|
+|Total children 7 months to 5 years|Number of children currently between the age 7 months to 5 years|
+|Latest grade - Normal|Number of children currently between the age 7 months to 5 years and latest grade is Normal|
+|Latest grade - SAM|Number of children currently between the age 7 months to 5 years and latest grade is SAM|
+|Latest grade - MAM|Number of children currently between the age 7 months to 5 years and latest grade is MAM|
+|Removed from SAM|Number of children currently between the age 7 months to 5 years and they are removed from SAM in latest encounter|
+|Added to SAM|Number of children currently between the age 7 months to 5 years and added to SAM in latest encounter|
+|CMTC referred child - State Hospital|Number of children currently between the age 7 months to 5 years and referred to state hospital|
+|CMTC referred child - SRH|Number of children currently between the age 7 months to 5 years and referred to SRH|
+|CMTC referred child - CHC Pindval|Number of children currently between the age 7 months to 5 years and referred to CHC Pindva;|
+|CMTC referred child - CHC KAPRADA|Number of children currently between the age 7 months to 5 years and referred to CHC Kaprada|
+|CMTC referred child - PHC hospital|Number of children currently between the age 7 months to 5 years and referred to PHC hospital|
+|CMTC referred child - Private Hospital|Number of children currently between the age 7 months to 5 years and referred to private hospital|
+|CMTC referred child - CHC NANAPONDHA|Number of children currently between the age 7 months to 5 years and referred to CHC Nanapondha|
+|CMTC referred child - Total|Number of children currently between the age 7 months to 5 years and referred to any facility|
+
+[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FLinelist_for_child_grwoth_monitoring_7_month_to_5_years&PARAM_DYNAMIC_WHERE=and+%22PHC%22+%3D+%27Mohnakavchali%27+and+%22Place+of+referral%22+like+%27%25State+hospital%25%27++and+visit_number%3D1+&_eventId_drillReport=&_flowExecutionKey=e197s2&reportLocale=en_GB)
+
+**Filters:**
+
+Start date and End Date - Encounter date
+
+PHC - List of PHCs
+
+Subcenter - List of Subcenters
+
+Village - List of villages
+
+Exit Status - Yes/No
+
+## 11. Child and Maternal Death
+
+**Criteria / Logic for data:**
+This report shows the data of child and maternal deaths reported.
+
+**Title of Report in Jasper:** [Child and Maternal Death](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_and_Maternal_Death&standAlone=true)
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|:--------|--|
+|PHC|Name of PHCs in the program area|
+|Neonatal Death|Number of neonatal deaths reported|
+|Infant Death|Number of Infant deaths reported|
+|Child Death|Number of child deaths reported|
+|Maternal Death|Number of Maternal deaths reported|
+
+[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FChild___Program_Exit_Linelist&PARAM_PHC_NAME=Rohiyal+jangal&Exited=&PARAM_DYNAMIC_WHERE=and+reason_for_exit+%3D+%27Child+Death%27+and+date_part%28%27day%27%2C+date_of_death%3A%3Atimestamp+-+to_date%28%22Date+of+birth%22%2C+%27dd-mm-yyyy%27%29%3A%3Atimestamp%29+%3C%3D+365&_eventId_drillReport=&_flowExecutionKey=e200s2&reportLocale=en_GB)
+
+**Filters:**
+
+Start date and End Date - Encounter date
+
+PHC - List of PHCs
+
+Subcenter - List of Subcenters
+
+Village - List of villages
+
+Exit Status - Yes/No
+
+## 12. High-risk Delivery Care
+
+**Criteria / Logic for data:**
+This report shows the data of delivery where the pregnancy was a high-risk pregnancy.
+
+**Title of Report in Jasper:** [High Risk delivery Care](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FHigh_Risk_Delivery_Care&standAlone=true)
+
 **Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
@@ -229,7 +440,7 @@ This report shows the data of delivery where the pregnancy was a high-risk pregn
 |LSCS|Number women delivered with LSCS|
 |High BP|Number of women delivered, who had high BP during their pregnancy|
 
-[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FDelivery_care_of_High_risk_Pregnancy_Linelist&PARAM_DYNAMIC_WHERE=+%22PHC%22%3D+%27Mohnakavchali%27+and+danger_sign+like+%27%25APH%25%27&_eventId_drillReport=&_flowExecutionKey=e185s2&reportLocale=en_GB)
+[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FDelivery_care_of_High_risk_Pregnancy_Linelist&PARAM_DYNAMIC_WHERE=+%22PHC%22%3D+%27Mohnakavchali%27+and+%22Height%22%3A%3Anumeric+%3C+145+&_eventId_drillReport=&_flowExecutionKey=e30s2&reportLocale=en_GB)
 
 **Filters:**
 
@@ -243,216 +454,10 @@ Village - List of Villages
 
 Exit Status - Yes/No
 
-## 7. Newborn Care
-
-**Criteria / Logic for data:**
-
-
-**Title of Report in Jasper:** [Newborn Care](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FNewborn_care&standAlone=true)
-
-**Columns (along with logic for columns except the basic ones):**
-
-|Column|Description|
-|:--------|--|
-|PHC|Name of PHCs in the program area|
-|Total Live Birth||
-|Grade according to WHO growth chart of birth weight - Severely underweight||
-|Grade according to WHO growth chart of birth weight - Moderatelt underweight||
-|Grade according to WHO growth chart of birth weight - Normal||
-|Newborn with ≥2500gm birth weight||
-|Newborn with 2001gm -2499gm birth weight||
-|Newborn with ≤1500gm birth weight||
-
-[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FLinelist_for_Newborn_care&PARAM_DYNAMIC_WHERE=and+%22PHC%22+%3D+%27Mohnakavchali%27+and+lt_or_eq_1_point_5_gm+%3E+0&_eventId_drillReport=&_flowExecutionKey=e188s2&reportLocale=en_GB)
-
-**Filters:**
-
-Start date and End Date - 
-
-PHC 
-
-Subcenter
-
-Village
-
-Exit Status
-
-## 8. KMC Care
-
-**Criteria / Logic for data:**
-
-**Title of Report in Jasper:** [KMC Care](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FKMC_Care&standAlone=true)
-
-**Columns (along with logic for columns except the basic ones):**
-
-|Column|Description|
-|:--------|--|
-|PHC|Name of PHCs in the program area|
-|KMC given - Numbers||
-|KMC given - Proportion||
-|Left Without KMC - Number||
-|Left Without KMC - Proportion||
-|Number of children with LBW||
-
-[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FLinelist_for_KMC_Care&PARAM_MANDATORY_START_DATE=2021-09-14T00%3A00%3A00&PARAM_MANDATORY_DATE_END=2021-11-12T00%3A00%3A00&PARAM_DYNAMIC_WHERE=and+%22PHC%22+%3D+%27Mohnakavchali%27+and+kmc_given+%3D+%27No%27&_eventId_drillReport=&_flowExecutionKey=e191s2&reportLocale=en_GB)
-
-**Filters:**
-
-Start date and End Date - 
-
-PHC 
-
-Subcenter
-
-Village
-
-Exit Status
-
-## 9. Child Growth Monitoring
-
-**Criteria / Logic for data:**
-
-**Title of Report in Jasper:** [Child Growth Monitoring](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_growth_monitoring&standAlone=true)
-
-**Columns (along with logic for columns except the basic ones):**
-
-|Column|Description|
-|:--------|--|
-|PHC|Name of PHCs in the program area|
-|Children at 0-6 months	- Current||
-|Children at 0-6 months	- Normal||
-|Children at 0-6 months	- Moderately underweight||
-|Children at 0-6 months	- Underweight||
-|Children at 7 months - Current||
-|Children at 7 months - Normal||
-|Children at 7 months - SAM||
-|Children at 7 months - MAM||
-
-[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FLinelist_for_child_growth_monitoring&PARAM_DYNAMIC_WHERE=and+%22PHC%22+%3D+%27Mohnakavchali%27+and+%22Age+in+months%22+between+6+and+6.5&_eventId_drillReport=&_flowExecutionKey=e194s2&reportLocale=en_GB)
-
-**Filters:**
-
-Start date and End Date - 
-
-PHC 
-
-Subcenter
-
-Village
-
-Exit Status
-
-## 10. Child Growth Monitoring (7 months to 5 years)
-
-**Criteria / Logic for data:**
-
-**Title of Report in Jasper:** [Child Growth Monitoring (7 months to 5 years)](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_growth_monitoring_7_month_to_5_year_&standAlone=true)
-
-**Columns (along with logic for columns except the basic ones):**
-
-|Column|Description|
-|:--------|--|
-|PHC|Name of PHCs in the program area|
-|Total children 7 months to 5 years||
-|Latest grade - Normal||
-|Latest grade - SAM||
-|Latest grade - MAM||
-|Removed from SAM||
-|Added to SAM||
-|CMTC referred child - State Hospital||
-|CMTC referred child - SRH||
-|CMTC referred child - CHC Pindval||
-|CMTC referred child - CHC KAPRADA||
-|CMTC referred child - PHC hospital||
-|CMTC referred child - Private Hospital||
-|CMTC referred child - CHC NANAPONDHA||
-|CMTC referred child - Total||
-
-[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FLinelist_for_child_grwoth_monitoring_7_month_to_5_years&PARAM_DYNAMIC_WHERE=and+%22PHC%22+%3D+%27Mohnakavchali%27+and+%22Place+of+referral%22+like+%27%25State+hospital%25%27++and+visit_number%3D1+&_eventId_drillReport=&_flowExecutionKey=e197s2&reportLocale=en_GB)
-
-**Filters:**
-
-Start date and End Date - 
-
-PHC 
-
-Subcenter
-
-Village
-
-Exit Status
-
-## 11. Child and Maternal Death
-
-**Criteria / Logic for data:**
-
-**Title of Report in Jasper:** [Child and Maternal Death](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_and_Maternal_Death&standAlone=true)
-
-**Columns (along with logic for columns except the basic ones):**
-
-|Column|Description|
-|:--------|--|
-|PHC|Name of PHCs in the program area|
-|Neonatal Death||
-|Infant Death||
-|Child Death||
-|Maternal Death||
-
-[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FChild___Program_Exit_Linelist&PARAM_PHC_NAME=Rohiyal+jangal&Exited=&PARAM_DYNAMIC_WHERE=and+reason_for_exit+%3D+%27Child+Death%27+and+date_part%28%27day%27%2C+date_of_death%3A%3Atimestamp+-+to_date%28%22Date+of+birth%22%2C+%27dd-mm-yyyy%27%29%3A%3Atimestamp%29+%3C%3D+365&_eventId_drillReport=&_flowExecutionKey=e200s2&reportLocale=en_GB)
-
-**Filters:**
-
-Start date and End Date - 
-
-PHC 
-
-Subcenter
-
-Village
-
-Exit Status
-
-## 12. High-risk Delivery Care
-
-**Criteria / Logic for data:**
-
-**Title of Report in Jasper:** [High-risk Delivery Care](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FHigh_Risk_Delivery_Care&standAlone=true)
-
-**Columns (along with logic for columns except the basic ones):**
-
-|Column|Description|
-|:--------|--|
-|PHC|Name of PHCs in the program area|
-|Height <145 cm	||
-|Age < 18 Yrs.||
-|BMI <16||
-|MUAC <18.5||
-|Hb <7gm % DURING ANC||
-|Gravida > 4||
-|APH||
-|Sickle Cell disease||
-|Twins||
-|Placenta Previa||
-|LSCS||
-|High BP||
-
-[Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FDelivery_care_of_High_risk_Pregnancy_Linelist&PARAM_DYNAMIC_WHERE=+%22PHC%22%3D+%27Mohnakavchali%27+and+danger_sign+like+%27%25APH%25%27&_eventId_drillReport=&_flowExecutionKey=e203s2&reportLocale=en_GB)
-
-**Filters:**
-
-Start date and End Date - 
-
-PHC 
-
-Subcenter
-
-Village
-
-Exit Status
-
 ## 13. Expectant Mothers with Number of Risks
 
 **Criteria / Logic for data:**
+This report shows the data of enrolled pregnant women with the number of risks in pregnancy.
 
 **Title of Report in Jasper:** [Expectant Mothers with Number of Risks](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FExpectant_Mothers_with_no_of_risk&standAlone=true) 
 
@@ -461,59 +466,60 @@ Exit Status
 |Column|Description|
 |:--------|--|
 |PHC|Name of PHCs in the program area|
-|Only one risk||
-|2-3 risks present||
-|More than 3 risks present||
+|Only one risk|Number of pregnant women with 1 risk factor|
+|2-3 risks present|Number of pregnant women with 2-3 risk factors|
+|More than 3 risks present|Number of pregnant women with more than 3 risk factors|
 
 [Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FLinelist_for_Expectant_Mothers&PARAM_DYNAMIC_WHERE=+%22PHC%22%3D+%27Mohnakavchali%27+and+total_no_of_risks+%3E+3&_eventId_drillReport=&_flowExecutionKey=e206s2&reportLocale=en_GB)
 
 **Filters:**
 
-Start date and End Date - 
+Start date and End Date - Encounter date
 
-PHC 
+PHC - List of PHCs
 
-Subcenter
+Subcenter - List of Subcenters
 
-Village
+Village - List of villages
 
-Exit Status
+Exit Status - Yes/No
 
 ## 14. Growth Monitoring(nutritional status)
 
 **Criteria / Logic for data:**
+Thus report shows the nutritional status change for enrolled children
 
 **Title of Report in Jasper:** [Growth Monitoring(nutritional status)](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FGrowth_Monitoring_nutritional_status&standAlone=true)
 
-**Columns (along with logic for columns except the basic ones):**
+**Columns (along with logic for columns except for the basic ones):**
 
 |Column|Description|
 |:--------|--|
 |PHC|Name of PHCs in the program area|
-|Total no. of Children||
-|SAM||
-|MAM||
-|Normal||
-|SAM to MAM||
-|MAM to Normal||
-|MAM to SAM||
-|Normal to MAM||
-|Normal to SAM||
-|SAM since last 6 Months||
+|Total no. of Children|Total number of enrolled children|
+|SAM|Total number of children with the nutritional status SAM|
+|MAM|Total number of children with the nutritional status MAM|
+|Normal|Total number of children with the nutritional status Normal|
+|SAM to MAM|Total number of children transferred to MAM from SAM in latest encounter|
+|MAM to Normal|Total number of children transferred to normal from MAM in latest encounter|
+|MAM to SAM|Total number of children transferred to SAM from MAM in latest encounter|
+|Normal to MAM|Total number of children transferred to MAM from normal in latest encounter|
+|Normal to SAM|Total number of children transferred to SAM from normal in latest encounter|
+|SAM since last 6 Months|Total number of children in SAM status from last 6 months|
 
 [Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FGrowth_Monitoring_nutritional_status__Linelist&PARAM_DYNAMIC_WHERE=+phc+%3D+%27Mohnakavchali%27+and+normal_visit_two+%3D+%27Yes%27+and+%28nutritional_status+%3D+%27MAM%27+and+visit_number+%3D+1%29&_eventId_drillReport=&_flowExecutionKey=e209s2&reportLocale=en_GB)
 
 **Filters:**
 
-Start date and End Date - 
+Start date and End Date - Encounter date
 
-PHC 
+PHC - List of PHCs
 
-Subcenter
+Subcenter - List of Subcenters
 
-Village
+Village - List of villages
 
-Exit Status
+Exit Status - Yes/No
 
 ## 15. Child - Morbidity Status Within 0-59 Days
 
@@ -538,17 +544,18 @@ Line List for this Report
 
 Start date and End Date - 
 
-PHC 
+PHC - List of PHCs
 
-Subcenter
+Subcenter - List of Subcenters
 
-Village
+Village - List of villages
 
-Exit Status
+Exit Status - Yes/No
 
 ## 16. Child - Not visited within 60 days of birth
 
 **Criteria / Logic for data:**
+This report shows the data of newborns who are not visited even once within 60 days of birth
 
 **Title of Report in Jasper:** [Child - Not visited within 60 days of birth](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild_PNC___Not_Visited_Within_60_Days_of_Birth&standAlone=true)
 
@@ -557,25 +564,26 @@ Exit Status
 |Column|Description|
 |:--------|--|
 |PHC|Name of PHCs in the program area|
-|Total Birth||
-|Total Unvisited Within 60 Days||
+|Total Birth|Total number of newborns|
+|Total Unvisited Within 60 Days|Total number of newborns not visited within 60 days of birth|
 
 [Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FChild_PNC_Linelist&PARAM_DATE_START=2021-09-17T11%3A17%3A18&PARAM_DATE_END=2021-11-15T11%3A17%3A18&PARAM_PHC_NAME=Rohiyal+jangal&Exited=&PARAM_DYNAMIC_WHERE=&_eventId_drillReport=&_flowExecutionKey=e215s2&reportLocale=en_GB)
 **Filters:**
 
 Start date and End Date - 
 
-PHC 
+PHC - List of PHCs
 
-Subcenter
+Subcenter - List of Subcenters
 
-Village
+Village - List of villages
 
-Exit Status
+Exit Status - Yes/No
 
 ## 17. Task generated and task completed
 
 **Criteria / Logic for data:**
+This report shows the encounetr/visits generated Vs completed by the field supervisors
 
 **Title of Report in Jasper:** [Task generated and task completed](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FTask_generated_and_task_completed&standAlone=true)
 
@@ -584,36 +592,36 @@ Exit Status
 |Column|Description|
 |:--------|--|
 |PHC|Name of PHCs in the program area|
-|ANC - Task generated||
-|ANC - Task Completed||
-|PNC - Task generated||
-|PNC - Task Completed||
-|SAM CHILDRENS(7 months - 5 years) - Task generated||
-|SAM CHILDRENS(7 months - 5 years) - Task Completed||
-|MAM CHILDRENS(7 months - 5 years) - Task generated||
-|MAM CHILDRENS(7 months - 5 years) - Task Completed||
-|NORMAL CHILDRENS(7 months - 5 years) - Task generated||
-|NORMAL CHILDRENS(7 months - 5 years) - Task Completed||
-|No Status - Task generated||
-|No Status - Task Completed||
-|Severely  Malnurished Children - Task generated||
-|Severely  Malnurished Children - Task completed||
-|Moderate Children - Task generated||
-|Moderate Children - Task completed||
-|Normal Grade Children - Task generated||
-|Normal Grade Children - Task completed||
-|No Status - Task generated||
-|No Status - Task Completed||
+|ANC - Task generated|Total ANC generated|
+|ANC - Task Completed|Total ANC completed|
+|PNC - Task generated|Total PNC generated|
+|PNC - Task Completed|Total PNC completed|
+|SAM CHILDRENS(7 months - 5 years) - Task generated|Total visits generated for SAM children|
+|SAM CHILDRENS(7 months - 5 years) - Task Completed|Total visits completed for SAM children|
+|MAM CHILDRENS(7 months - 5 years) - Task generated|Total visits genrated for MAM children|
+|MAM CHILDRENS(7 months - 5 years) - Task Completed|Total visits completed for MAM children|
+|NORMAL CHILDRENS(7 months - 5 years) - Task generated|Total visits generated for normal children|
+|NORMAL CHILDRENS(7 months - 5 years) - Task Completed|Total visits completed for normal children|
+|No Status - Task generated|Total visits generated for children with no status|
+|No Status - Task Completed|Total visits completed for children with no status|
+|Severely  Malnurished Children - Task generated|Total visits generated for severely malnourished children|
+|Severely  Malnurished Children - Task completed|Total visits completed for severely malnourished children|
+|Moderate Children - Task generated|Total visits genrated for moderately manourished children|
+|Moderate Children - Task completed|Total visits completed for moderately malnourished children|
+|Normal Grade Children - Task generated|Total visits generated for normal grade children|
+|Normal Grade Children - Task completed|Total visits completed for normal grade children|
+|No Status - Task generated|Total visits generated for children with no status|
+|No Status - Task Completed|Total visits completed for children with no status|
 
 [Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FTask_generated_child_grade&PARAM_DYNAMIC_WHERE=phc++%3D+%27Mohnakavchali%27+and+f_previous_status+%3D+%27Severely+Underweight%27&_eventId_drillReport=&_flowExecutionKey=e216s2&reportLocale=en_GB)
 **Filters:**
 
-Start date and End Date - 
+Start date and End Date - Encounter date
 
-PHC 
+PHC - List of PHCs
 
-Subcenter
+Subcenter - List of Subcenters
 
-Village
+Village - List of villages
 
-Exit Status
+Exit Status - Yes/No
