@@ -44,7 +44,8 @@ Requirement Document - https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdX
 
 ## 1. Registration of Pregnant Woman
 
-**Criteria / Logic for data:**
+**Criteria / Logic for data:** 
+This report shows the data of all the pregnant women who are enrolled in the pregnancy program.
 
 **Title of Report in Jasper:** [Registration of Pregnant Woman](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FRegistration_of_pregnant_women&standAlone=true)
 
@@ -62,7 +63,7 @@ Requirement Document - https://docs.google.com/spreadsheets/d/1rilYb_F-zWMTyiYdX
 
 **Filters:**
 
-Start date and End Date - 
+Start date and End Date - On enrolment date.
 
 PHC: List of PHCs
 
@@ -75,6 +76,7 @@ Exit Status: Yes/No
 ## 2. Current ANC - actionable
 
 **Criteria / Logic for data:**
+This report shows the data where pregnant women have completed their 32 weeks of pregnancy but complete checkup is not done.
 
 **Title of Report in Jasper:** [Current ANC - actionable](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FCurrent_ANC___Actionable&standAlone=true)
 
@@ -104,6 +106,7 @@ Exit Status: Yes/No
 ## 3. Delivered Women - Achievement
 
 **Criteria / Logic for data:**
+This report shows the achievement of the team. how many women have delivered and their complete checkup was done.
 
 **Title of Report in Jasper:** [Delivered Women - Achievement](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FDelivered_Women___Achievement&standAlone=true)
 
@@ -133,6 +136,7 @@ Exit Status: Yes/No
 ## 4. Status of anemia among registered ANC and PNC
 
 **Criteria / Logic for data:**
+This report shows how many women are in pregnancy program and severe anemic, moderate anemicetc.
 
 **Title of Report in Jasper:** [Status of anemia among registered ANC and PNC](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FStatus_of_anemia_among_registered_ANC__and_PNC&standAlone=true)
 
@@ -165,6 +169,7 @@ Exit Status: Yes/No
 ## 5. Delivery Care
 
 **Criteria / Logic for data:**
+This report shows the data of all the deliveries that happened in the program area.
 
 **Title of Report in Jasper:** [Delivery Care](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FDelivery_care&standAlone=true)
 
@@ -173,35 +178,36 @@ Exit Status: Yes/No
 |Column|Description|
 |:--------|--|
 |PHC|Name of PHCs in the program area|
-|Delivery outcome - Live birth||
-|Delivery outcome - Still birth||
-|Delivery outcome - Total||
-|Place of delivery - Home||
-|Place of delivery - Hospita||
-|Place of delivery - On way||
-|Place of delivery - Total||
-|Presence of Arogya Shaheli - Home||
-|Presence of Arogya Shaheli - Hospital||
-|Presence of Arogya Shaheli - On way||
-|Presence of Arogya Shaheli - Total||
+|Delivery outcome - Live birth|Number of live birth|
+|Delivery outcome - Still birth|Number of still birth|
+|Delivery outcome - Total|Number f total outcome received|
+|Place of delivery - Home|Number of deliveries conducted at home|
+|Place of delivery - Hospita|Number of deliveries conducted at Hospital|
+|Place of delivery - On way|Number of deliveries conducted on the way to hospital|
+|Place of delivery - Total|Total of deliveries conducted at home, hospital and on the way|
+|Presence of Arogya Shaheli - Home|Number of deliveries conducted at home in the presence of Arogya Saheli|
+|Presence of Arogya Shaheli - Hospital|Number of deliveries conducted at a hospital in the presence of Arogya Saheli|
+|Presence of Arogya Shaheli - On way|Number of deliveries conducted on the way in the presence of Arogya Saheli|
+|Presence of Arogya Shaheli - Total|Number of total deliveries conducted in the presence of Arogya Saheli|
 
 [Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FDelivery_line_list&PARAM_DYNAMIC_WHERE=and+phc+%3D+%27Mohnakavchali%27+and+delivery_place+%3D+%27On+the+way%27&_eventId_drillReport=&_flowExecutionKey=e179s2&reportLocale=en_GB)
 
 **Filters:**
 
-Start date and End Date - 
+Start date and End Date - Date of deliveries
 
-PHC 
+PHC - List of PHCs
 
-Subcenter
+Subcenter - List of Sub-centers
 
-Village
+Village - List of Villages
 
-Exit Status
+Exit Status - Yes/No
 
 ## 6. Delivery Care of High Risk
 
 **Criteria / Logic for data:**
+This report shows the data of delivery where the pregnancy was a high-risk pregnancy.
 
 **Title of Report in Jasper:** [Delivery Care of High Risk](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FDelivery_care_of_High_risk_Pregnancy&standAlone=true)
 
@@ -210,36 +216,37 @@ Exit Status
 |Column|Description|
 |:--------|--|
 |PHC|Name of PHCs in the program area|
-|Height <145 cm||
-|Age < 18 Yrs.||
-|BMI <16||
-|MUAC <18.5||
-|Hb <7gm % DURING ANC||
-|Gravida > 4||
-|APH||
-|Sickle Cell Disease||
-|Twins||
-|Placenta Previa||
-|LSCS||
-|High BP||
+|Height <145 cm|Number of women delivered with the height <145 cms|
+|Age < 18 Yrs.|Number of women delivered with the Age <18 years (underage pregnancy)|
+|BMI <16|Number of women delivered, with the BMI <16 (Underweight pregnancy) during pregnancy|
+|MUAC <18.5|Number of women delivered with the MUAC <18.5 during pregnancy|
+|Hb <7gm % DURING ANC|Number of women delivered with HB <7gms% (Severe Anemic) during their pregnancy period|
+|Gravida > 4|Number of women delivered with the Gravida > 4 (Multipara)|
+|APH|Number of women delivered with the Anti Partum haemorrhage episode during their pregnancy|
+|Sickle Cell Disease|Number of women delivered with sickle cell disease|
+|Twins|Number of women delivered twins|
+|Placenta Previa|Number of women delivered with Placenta previs|
+|LSCS|Number women delivered with LSCS|
+|High BP|Number of women delivered, who had high BP during their pregnancy|
 
 [Line List for this Report](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&reportUnit=%2FJNPCT%2FReports%2FLinelists%2FDelivery_care_of_High_risk_Pregnancy_Linelist&PARAM_DYNAMIC_WHERE=+%22PHC%22%3D+%27Mohnakavchali%27+and+danger_sign+like+%27%25APH%25%27&_eventId_drillReport=&_flowExecutionKey=e185s2&reportLocale=en_GB)
 
 **Filters:**
 
-Start date and End Date - 
+Start date and End Date - Delivery date
 
-PHC 
+PHC - List of PHCs
 
-Subcenter
+Subcenter - List of Subcenters
 
-Village
+Village - List of Villages
 
-Exit Status
+Exit Status - Yes/No
 
 ## 7. Newborn Care
 
 **Criteria / Logic for data:**
+
 
 **Title of Report in Jasper:** [Newborn Care](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FNewborn_care&standAlone=true)
 
