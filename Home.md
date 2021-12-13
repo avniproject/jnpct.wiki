@@ -527,22 +527,22 @@ Exit Status - Yes/No
 
 **Title of Report in Jasper:** [Child - Morbidity Status Within 0-59 Days](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJNPCT%2FReports%2FAggregates&reportUnit=%2FJNPCT%2FReports%2FAggregates%2FChild___Morbidity_Status_Within_0_59_Days&standAlone=true)
 
-**Columns (along with logic for columns except the basic ones):**
+**Columns (along with logic for columns except for the basic ones):**
 
 |Column|Description|
 |:--------|--|
 |PHC|Name of PHCs in the program area|
-|||
-|||
-|||
-|||
-|||
+|Total number of children 0-59 days children|Number of children in the program with the age 0-59 days|
+|Type of Morbidity - Low birth weight|Number of children with low birth weight and age is between 0-59 days|
+|Type of Morbidity - Diarrhoea|Number of children with diarrhoea and age is between 0-59 days|
+|Type of Morbidity - Sepsis |Number of children with sepsis and age is between 0-59 days|
+|Type of Morbidity - Others|Number of children with any other morbidity and age is between 0-59 days|
 
 Line List for this Report
 
 **Filters:**
 
-Start date and End Date - 
+Start date and End Date - Encounter date (PNC)
 
 PHC - List of PHCs
 
